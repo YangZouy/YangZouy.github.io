@@ -1,0 +1,2411 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>LeetCode 热题 HOT 100 · 下篇（共 44 题） | 茯茶养生人的博客</title><meta name="author" content="邹阳,3075879316@qq.com"><meta name="copyright" content="邹阳"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="LeetCode热题HOT100下篇44题的题解与思路整理">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LeetCode 热题 HOT 100 · 下篇（共 44 题）">
+<meta property="og:url" content="http://zyydgrbk.top/2026/10/10/hot100-xia-pian-44-ti/index.html">
+<meta property="og:site_name" content="茯茶养生人的博客">
+<meta property="og:description" content="LeetCode热题HOT100下篇44题的题解与思路整理">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png">
+<meta property="article:published_time" content="2026-10-10T00:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-07T05:29:55.464Z">
+<meta property="article:author" content="邹阳">
+<meta property="article:tag" content="算法">
+<meta property="article:tag" content="LeetCode">
+<meta property="article:tag" content="Hot100">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png"><link rel="shortcut icon" href="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png"><link rel="canonical" href="http://zyydgrbk.top/2026/10/10/hot100-xia-pian-44-ti/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/css/font.css"><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"找不到您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: undefined,
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'LeetCode 热题 HOT 100 · 下篇（共 44 题）',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-07 13:29:55'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/font.css"><link rel="stylesheet" href="/css/rag-search.css"><meta name="generator" content="Hexo 6.3.0"><link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">104</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">172</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">7</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/categories/AI%E5%AE%9E%E8%B7%B5/"><i class="fa-fw fas fa-robot"></i><span> AI实践</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于我</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="茯茶养生人的博客"><img class="site-icon" src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png"/><span class="site-name">茯茶养生人的博客</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/categories/AI%E5%AE%9E%E8%B7%B5/"><i class="fa-fw fas fa-robot"></i><span> AI实践</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于我</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">LeetCode 热题 HOT 100 · 下篇（共 44 题）</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-10-10T00:00:00.000Z" title="发表于 2026-10-10 08:00:00">2026-10-10</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-07T05:29:55.464Z" title="更新于 2026-12-07 13:29:55">2026-12-07</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/">算法与数据结构</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="LeetCode 热题 HOT 100 · 下篇（共 44 题）"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><h1>LeetCode 热题 HOT 100 · 下篇（共 44 题）</h1>
+<blockquote>
+<p>🎯 面试方向：AI 应用 / Agent 开发 · 面试手撕<br>
+📖 全篇 <strong>44 题</strong>，按原「难度重排」顺序连续编排（Day01 → Day08，跨天不拆题）<br>
+🧩 每题含：题目 → 解析 → 代码；代码中的注释为用户本人所写，已原样保留<br>
+🚫 困难档（Day09 / Day10）未收录<br>
+⚠️ 正文标题的「第 N 题」是 HOT100 题单序号；索引表 <code>#</code> 是本篇连续序号</p>
+</blockquote>
+<hr>
+<h2 id="本篇概览">本篇概览</h2>
+<table>
+<thead>
+<tr>
+<th>天次</th>
+<th>覆盖主题</th>
+<th>题数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day05（续）</td>
+<td>链表 / 二叉树 / LRU</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Day06</td>
+<td>树 / 图 / 回溯</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Day07</td>
+<td>二分 / 栈 / 堆 / 贪心 / DP</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Day08</td>
+<td>动态规划 / 双指针</td>
+<td>13</td>
+</tr>
+</tbody>
+</table>
+<h2 id="题目索引">题目索引</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>题名</th>
+<th>HOT100</th>
+<th>LeetCode</th>
+<th>难度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>验证二叉搜索树</td>
+<td>44</td>
+<td>98</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BST 中第 K 小的元素</td>
+<td>45</td>
+<td>230</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>3</td>
+<td>二叉树的右视图</td>
+<td>46</td>
+<td>199</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>4</td>
+<td>二叉树展开为链表</td>
+<td>47</td>
+<td>114</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>5</td>
+<td>前序与中序构造二叉树</td>
+<td>48</td>
+<td>105</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>6</td>
+<td>路径总和 III</td>
+<td>49</td>
+<td>437</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>7</td>
+<td>二叉树的最近公共祖先</td>
+<td>50</td>
+<td>236</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>8</td>
+<td>岛屿数量</td>
+<td>52</td>
+<td>200</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>9</td>
+<td>腐烂的橘子</td>
+<td>53</td>
+<td>994</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>10</td>
+<td>课程表</td>
+<td>54</td>
+<td>207</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>11</td>
+<td>实现 Trie（前缀树）</td>
+<td>55</td>
+<td>208</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>12</td>
+<td>全排列</td>
+<td>56</td>
+<td>46</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>13</td>
+<td>子集</td>
+<td>57</td>
+<td>78</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>14</td>
+<td>电话号码的字母组合</td>
+<td>58</td>
+<td>17</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>15</td>
+<td>组合总和</td>
+<td>59</td>
+<td>39</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>16</td>
+<td>括号生成</td>
+<td>60</td>
+<td>22</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>17</td>
+<td>单词搜索</td>
+<td>61</td>
+<td>79</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>18</td>
+<td>分割回文串</td>
+<td>62</td>
+<td>131</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>19</td>
+<td>搜索二维矩阵</td>
+<td>65</td>
+<td>74</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>20</td>
+<td>查找区间</td>
+<td>66</td>
+<td>34</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>21</td>
+<td>搜索旋转排序数组</td>
+<td>67</td>
+<td>33</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>22</td>
+<td>旋转排序数组最小值</td>
+<td>68</td>
+<td>153</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>23</td>
+<td>最小栈</td>
+<td>71</td>
+<td>155</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>24</td>
+<td>字符串解码</td>
+<td>72</td>
+<td>394</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>25</td>
+<td>每日温度</td>
+<td>73</td>
+<td>739</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>26</td>
+<td>数组中的第 K 个最大元素</td>
+<td>75</td>
+<td>215</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>27</td>
+<td>前 K 个高频元素</td>
+<td>76</td>
+<td>347</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>28</td>
+<td>跳跃游戏</td>
+<td>79</td>
+<td>55</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>29</td>
+<td>跳跃游戏 II</td>
+<td>80</td>
+<td>45</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>30</td>
+<td>划分字母区间</td>
+<td>81</td>
+<td>763</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>31</td>
+<td>打家劫舍</td>
+<td>84</td>
+<td>198</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>32</td>
+<td>完全平方数</td>
+<td>85</td>
+<td>279</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>33</td>
+<td>零钱兑换</td>
+<td>86</td>
+<td>322</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>34</td>
+<td>单词拆分</td>
+<td>87</td>
+<td>139</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>35</td>
+<td>最长递增子序列</td>
+<td>88</td>
+<td>300</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>36</td>
+<td>乘积最大子数组</td>
+<td>89</td>
+<td>152</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>37</td>
+<td>分割等和子集</td>
+<td>90</td>
+<td>416</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>38</td>
+<td>不同路径</td>
+<td>91</td>
+<td>62</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>39</td>
+<td>最小路径和</td>
+<td>92</td>
+<td>64</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>40</td>
+<td>最长回文子串</td>
+<td>93</td>
+<td>5</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>41</td>
+<td>最长公共子序列</td>
+<td>94</td>
+<td>1143</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>42</td>
+<td>颜色分类</td>
+<td>98</td>
+<td>75</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>43</td>
+<td>下一个排列</td>
+<td>99</td>
+<td>31</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>44</td>
+<td>寻找重复数</td>
+<td>100</td>
+<td>287</td>
+<td>中等</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1>Day05 · 链表 / 二叉树 / LRU（续）</h1>
+<h2 id="第-44-题-·-验证二叉搜索树-LeetCode-98-🟡-中等">第 44 题 · 验证二叉搜索树　<code>LeetCode 98</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/validate-binary-search-tree/">https://leetcode.cn/problems/validate-binary-search-tree/</a></p>
+<h3 id="题目">题目</h3>
+<p>判断一棵二叉树是否是「合法的二叉搜索树（BST）」：每个节点，其左子树所有值 &lt; 它 &lt; 右子树所有值。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：[2,1,3] -> true；[5,1,4,null,null,3,6] -> false（根右子树里 3 < 5）
+</code></pre>
+<h3 id="解析-·-下传「值区间」-low-high">解析 · 下传「值区间」(low, high)</h3>
+<p>对每个节点维护「允许的取值范围」开区间 <code>(low, high)</code>。初始根在 <code>(-∞, +∞)</code>。递归下传：左子树范围为 <code>(low, node.val)</code>、右子树范围为 <code>(node.val, high)</code>。一旦某节点值不落在自己范围内即非法。</p>
+<blockquote>
+<p>❓ 为什么不能只判断「左&lt;根&lt;右」相邻三个节点？<br>
+反例 <code>[5,1,4,null,null,3,6]</code>：每个局部 <code>1&lt;5</code> 且 <code>4&gt;5</code> 看似 OK，但右子树里出现 <code>3&lt;5</code> 全局违法；只有用「区间」把祖先约束一路下传才能抓到。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(h)</p>
+<h3 id="代码">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def is_valid_bst(root: "TreeNode | None") -> bool:
+    """
+    下传开区间 (low, high)，越界即非法。
+    """
+    
+    def dfs(node, low, high):
+        if not node:
+            return True
+        if not (low < node.val < high):
+            return False
+        return dfs(node.left, low, node.val) and dfs(node.right, node.val, high)
+
+    return dfs(root, float("-inf"), float("inf"))
+</code></pre>
+<hr>
+<h2 id="第-45-题-·-BST-中第-K-小的元素-LeetCode-230-🟡-中等">第 45 题 · BST 中第 K 小的元素　<code>LeetCode 230</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/kth-smallest-element-in-a-bst/">https://leetcode.cn/problems/kth-smallest-element-in-a-bst/</a></p>
+<h3 id="题目-2">题目</h3>
+<p>在二叉搜索树（BST）中，返回「第 k 小」的元素（k 从 1 开始）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：root = [3,1,4,null,2], k = 3
+输出：3（中序 1,2,3,4，第 3 小是 3）
+</code></pre>
+<h3 id="解析-·-中序遍历数到第-k-个">解析 · 中序遍历数到第 k 个</h3>
+<p>BST 的中序遍历天然是「升序」。一路向左-根-右，每访问一个节点计数 <code>cnt++</code>，当 <code>cnt==k</code> 返回当前值。</p>
+<p><strong>复杂度</strong>：时间 O(k + h)（找到即停）　空间 O(h)</p>
+<h3 id="代码-2">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def kth_smallest(root: "TreeNode | None", k: int) -> int:
+    """
+    BST 中序遍历，数到第 k 个返回。
+    """
+    # 计数器 记录访问节点
+    cnt = 0
+
+    def dfs(node):
+        # 声明使用外层函数的cnt变量
+        nonlocal cnt
+        if not node:
+            return None
+        # 遍历左子树
+        l = dfs(node.left)
+        if l is not None:
+            return l
+        # 访问根节点
+        cnt += 1
+        if cnt == k:
+            return node.val
+        # 最后遍历右子树
+        return dfs(node.right)
+
+    return dfs(root)
+</code></pre>
+<hr>
+<h2 id="第-46-题-·-二叉树的右视图-LeetCode-199-🟡-中等">第 46 题 · 二叉树的右视图　<code>LeetCode 199</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/binary-tree-right-side-view/">https://leetcode.cn/problems/binary-tree-right-side-view/</a></p>
+<h3 id="题目-3">题目</h3>
+<p>从右边看一棵二叉树，返回「每一层最右侧」看到的节点值（右视图）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：[1,2,3,null,5,null,4]
+输出：[1,3,4]
+</code></pre>
+<h3 id="解析-·-层序遍历取每层最后一个">解析 · 层序遍历取每层最后一个</h3>
+<p>和层序遍历一样用 BFS，每收集完一层，取该层「最后一个出队节点」的值（即最右）加入结果。</p>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(层宽)</p>
+<h3 id="代码-3">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def right_side_view(root: "TreeNode | None") -> list[int]:
+    """
+    层序遍历，每层取最后一个（最右）节点。
+    """
+    
+    if not root:
+        return []
+    # q是当前层的节点队列
+    res, q = [], [root]
+    while q:
+        # 当前层最右边的节点值
+        res.append(q[-1].val)
+        # 构建下一层的队列
+        nxt = []
+        for n in q:
+            # 先左后右
+            if n.left:
+                nxt.append(n.left)
+            if n.right:
+                nxt.append(n.right)
+        # q更新为下一层
+        q = nxt
+    return res
+</code></pre>
+<hr>
+<h2 id="第-47-题-·-二叉树展开为链表-LeetCode-114-🟡-中等">第 47 题 · 二叉树展开为链表　<code>LeetCode 114</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/">https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/</a></p>
+<h3 id="题目-4">题目</h3>
+<p>把二叉树「原地」展开成一个只有右指针的单链表，顺序为原树的「先序遍历」。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：[1,2,5,3,4,null,6]
+输出：1->2->3->4->5->6（全部挂 right，left 置空）
+</code></pre>
+<h3 id="解析-·-找左子树最右节点，把右子树接它后面">解析 · 找左子树最右节点，把右子树接它后面</h3>
+<p>对当前节点 <code>cur</code>：若它有左子树，找到左子树「最右的节点」<code>pre</code>。把 <code>cur</code> 的右子树接到 <code>pre.right</code>，再把 <code>cur</code> 的左子树整体搬到 <code>cur.right</code>，<code>cur.left</code> 置空。<code>cur</code> 沿右指针前进，重复直到末尾。</p>
+<p><strong>复杂度</strong>：时间 O(n)（每个节点最多被访问一次）　空间 O(1)（原地）</p>
+<h3 id="代码-4">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def flatten(root: "TreeNode | None") -> None:
+    cur = root
+    while cur:
+        if cur.left:
+            # 找到当前节点左子树的最右节点
+            pre = cur.left
+            while pre.right:
+                pre = pre.right
+            # 将最右节点的下个节点设置为当前节点的右子树
+            pre.right = cur.right
+            # 因为链表没有left指针，所以将原来cur的左子树整体移动到右边
+            cur.right = cur.left
+            # left置空
+            cur.left = None
+        # 移动到下一个节点继续处理
+        cur = cur.right
+</code></pre>
+<hr>
+<h2 id="第-48-题-·-前序与中序构造二叉树-LeetCode-105-🟡-中等">第 48 题 · 前序与中序构造二叉树　<code>LeetCode 105</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/">https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/</a></p>
+<h3 id="题目-5">题目</h3>
+<p>给定一棵二叉树的「前序遍历」<code>preorder</code> 和「中序遍历」<code>inorder</code>，重建这棵树并返回根节点。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：preorder = [3,9,20,15,7], inorder = [9,3,15,20,7]
+输出：[3,9,20,null,null,15,7]
+</code></pre>
+<h3 id="解析-·-分治-哈希定位根">解析 · 分治 + 哈希定位根</h3>
+<p>前序第一个元素一定是「当前子树的根」。在中序里找到根的位置 <code>i</code>：左侧 <code>[0,i-1]</code> 是左子树、右侧 <code>[i+1,ir]</code> 是右子树。前序里根的下一个元素即左子树根，用前序指针整体推进。中序用哈希表 <code>idx</code> 快速查根下标。</p>
+<blockquote>
+<p>❓ 为什么前序指针要「整体推进」而不是每次二分？<br>
+前序顺序就是「根-左子树全部-右子树全部」，用一个迭代器 <code>next(pre)</code> 顺次取根，配合中序的区间划分，天然对应每棵子树的根。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n)（每个节点建一次）　空间 O(n)（哈希表 + 递归栈）</p>
+<h3 id="代码-5">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def build_tree(preorder: list[int], inorder: list[int]) -> "TreeNode | None":
+    """
+    前序首元素为根，中序哈希定位，递归划分左右。
+    """
+    # 建立中序值到索引的哈希表
+    idx = &#123;v: i for i, v in enumerate(inorder)&#125;
+    # 创建前序遍历的迭代器 用next依次获取元素，不用手动维护前序索引
+    pre = iter(preorder)
+
+    def dfs(il, ir):
+        # 超出边界情况
+        if il > ir:
+            return None
+        # 获取当前子树的根节点值
+        val = next(pre)
+        i = idx[val]
+        node = TreeNode(val)
+        node.left = dfs(il, i - 1)
+        node.right = dfs(i + 1, ir)
+        return node
+
+    return dfs(0, len(inorder) - 1)
+</code></pre>
+<hr>
+<h1>Day06 · 树 / 图 / 回溯</h1>
+<h2 id="第-49-题-·-路径总和-III-LeetCode-437-🟡-中等">第 49 题 · 路径总和 III　<code>LeetCode 437</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/path-sum-iii/">https://leetcode.cn/problems/path-sum-iii/</a></p>
+<h3 id="题目-6">题目</h3>
+<p>给定二叉树和一个整数 <code>targetSum</code>，求「路径和等于 targetSum」的路径数目。路径「不必从根开始、也不必到叶子结束」，但必须向下连续。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：[10,5,-3,3,2,null,11,3,-2,null,1], targetSum = 8
+输出：3（路径：5->3、5->2->1、-3->11）
+</code></pre>
+<h3 id="解析-·-树上前缀和-回溯">解析 · 树上前缀和 + 回溯</h3>
+<p><code>dfs</code> 带着「从根到当前节点」的前缀和 <code>presum</code> 往下走。用字典 <code>count</code> 记「各前缀和出现过几次」。以当前节点结尾、和为 <code>target</code> 的路径数 = <code>count[presum - target]</code>（之前有多少前缀和能与之凑成 target）。访问当前节点后把 <code>presum</code> 加入 <code>count</code>，递归完左右子树再把 <code>presum</code> 从 <code>count</code> 减掉（回溯，避免影响别的分支）。</p>
+<p><strong>复杂度</strong>：时间 O(n)（每节点一次）　空间 O(n)（<code>count</code> + 递归栈）</p>
+<h3 id="代码-6">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def path_sum(root: "TreeNode | None", target: int) -> int:
+    """
+    树上前缀和：count 记前缀和次数，回溯时减回。
+    """
+    from collections import defaultdict
+
+    count = defaultdict(int)
+    # 前缀和为0出现1次
+    count[0] = 1
+    ans = 0
+
+    def dfs(node, presum):
+        nonlocal ans
+        if not node:
+            return
+        # 计算当前节点的前缀和
+        presum += node.val
+        # defaultdict的优点就是当count中没有presum - target这个值时，会返回0
+        # 普通字典会返回keyError
+        ans += count[presum - target]
+        count[presum] += 1
+        dfs(node.left, presum)
+        dfs(node.right, presum)
+        # 回溯：移除当前前缀和（避免影响其他分支）
+        # 写在当前节点递归函数的最后，是因为左右子树遍历时需要用到该节点的presum
+        # 回溯需要写在所有子树处理完成之后
+        count[presum] -= 1
+
+    dfs(root, 0)
+    return ans
+</code></pre>
+<hr>
+<h2 id="第-50-题-·-二叉树的最近公共祖先-LeetCode-236-🟡-中等">第 50 题 · 二叉树的最近公共祖先　<code>LeetCode 236</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/">https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/</a></p>
+<h3 id="题目-7">题目</h3>
+<p>给定一棵普通二叉树和两个节点 <code>p</code>、<code>q</code>，求它们的最近公共祖先（LCA）：深度最大、且同时是 p/q 祖先的节点。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：[3,5,1,6,2,0,8,null,null,7,4], p=5, q=1
+输出：3（5 和 1 的最近公共祖先是 3）
+</code></pre>
+<h3 id="解析-·-后序递归">解析 · 后序递归</h3>
+<p>递归返回「在子树中找到的 p/q 节点」（找不到返回 <code>null</code>）。对当前节点：</p>
+<ul>
+<li>若它就是 <code>p</code> 或 <code>q</code>，直接返回自己（向上传递）</li>
+<li>若左右子树都「非空返回值」，说明 p、q 分列两侧，当前节点就是 LCA</li>
+<li>否则把「非空的那一侧」向上传</li>
+</ul>
+<blockquote>
+<p>❓ 为什么左右都非空就说明 LCA 在当前节点？<br>
+因为 p、q 一个在左子树、一个在右子树，能同时成为它们祖先的最低节点就是「分叉点」——当前节点。</p>
+</blockquote>
+<blockquote>
+<p>📌 返回值有三种：</p>
+<ol>
+<li><code>None</code>（左右子树既没有 p 也没有 q）</li>
+<li><code>p</code> 或 <code>q</code>（当前子树中找到了 p 或者 q）</li>
+<li>返回 LCA（当前子树中找到了最近公共祖先）</li>
+</ol>
+</blockquote>
+<p><strong>流程示意</strong>（<code>[3,5,1,...]</code>, p=5, q=1）</p>
+<pre class=" language-language-text"><code class="language-language-text">左子树(以5为根)含 p=5 -> 返回 5
+右子树(以1为根)含 q=1 -> 返回 1
+根3 收到左右都非空 -> 返回 3 即为 LCA ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(h)</p>
+<h3 id="代码-7">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def lowest_common_ancestor(root: "TreeNode | None", p: "TreeNode", q: "TreeNode") -> "TreeNode | None":
+    """
+    后序递归：左右各找到一则返回当前为 LCA。
+    """
+    # 完整的终止条件
+    if not root or root is p or root is q:
+        return root
+    left = lowest_common_ancestor(root.left, p, q)
+    right = lowest_common_ancestor(root.right, p, q)
+    # 左右都找到，那就是LCA
+    if left and right:
+        return root
+    # 找到了其中一个，或者两个都没有找到
+    return left or right
+</code></pre>
+<hr>
+<h2 id="第-52-题-·-岛屿数量-LeetCode-200-🟡-中等">第 52 题 · 岛屿数量　<code>LeetCode 200</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/number-of-islands/">https://leetcode.cn/problems/number-of-islands/</a></p>
+<h3 id="题目-8">题目</h3>
+<p>给你一个二维网格，<code>'1'</code> 表示陆地、<code>'0'</code> 表示水。相连的陆地（上下左右四连通）组成一座岛。求岛屿数量。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：grid = [["1","1","0"],["1","0","0"],["0","0","1"]]
+输出：2
+</code></pre>
+<h3 id="解析-·-DFS-洪泛（淹没法）">解析 · DFS 洪泛（淹没法）</h3>
+<p>遍历每个格子，遇到 <code>'1'</code> 就启动一次 DFS，把它连通的所有陆地都「原地改成 <code>'0'</code>」（标记已访问），同时岛屿计数 +1。这样每个岛只会被数一次。</p>
+<blockquote>
+<p>❓ 为什么要把访问过的陆地改成 <code>'0'</code>？<br>
+否则下次遍历到同一座岛的其他格子会重复计数；原地改成 <code>'0'</code> 既标记已访问又不占额外空间。</p>
+</blockquote>
+<p><strong>流程示意</strong>（grid 如上）</p>
+<pre class=" language-language-text"><code class="language-language-text">(0,0)='1' -> DFS 淹没 (0,0),(0,1),(1,0) 成 '0', cnt=1
+(0,2)='0' 跳过
+(1,1)='0' 跳过
+(2,0),(2,1)='0' 跳过
+(2,2)='1' -> DFS 淹没它, cnt=2
+结束 cnt=2 ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(mn)（每个格子最多访问一次）　空间 O(mn)（递归栈，最坏直线岛）</p>
+<h3 id="代码-8">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def num_islands(grid: list[list[str]]) -> int:
+    # 边界处理
+    if not grid:
+        return 0
+    # 获取网格尺寸
+    m, n = len(grid), len(grid[0])
+    cnt = 0
+
+    def dfs(i, j):
+        # 退出递归条件
+        if not (0 <= i < m and 0 <= j < n) or grid[i][j] != "1":
+            return
+        # 标记已访问
+        grid[i][j] = "0"
+        # 遍历四个方向
+        for di, dj in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
+            dfs(i + di, j + dj)
+    # 主循环:
+    for i in range(m):
+        for j in range(n):
+            if grid[i][j] == "1":
+                dfs(i, j)
+                cnt += 1
+    return cnt
+</code></pre>
+<hr>
+<h2 id="第-53-题-·-腐烂的橘子-LeetCode-994-🟡-中等">第 53 题 · 腐烂的橘子　<code>LeetCode 994</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/rotting-oranges/">https://leetcode.cn/problems/rotting-oranges/</a></p>
+<h3 id="题目-9">题目</h3>
+<p>网格里 0=空、1=新鲜橘子、2=腐烂橘子。每分钟，腐烂橘子使其「上下左右」的新鲜橘子变腐烂。求多少分钟后所有橘子都烂；若不可能全部腐烂返回 -1。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：grid = [[2,1,1],[1,1,0],[0,1,1]]
+输出：4
+</code></pre>
+<h3 id="解析-·-多源-BFS（层序扩散）">解析 · 多源 BFS（层序扩散）</h3>
+<p>把所有初始腐烂橘子同时入队（多源），逐层扩散：每弹一层就把这一分钟内新烂的橘子入队，计时 +1。扩散结束若还有 <code>'1'</code> 新鲜橘子，说明有孤立的，返回 -1。</p>
+<blockquote>
+<p>❓ 为什么初始多个腐烂要「同时」入队而不是一个个 BFS？<br>
+因为它们是同一时刻开始传播；同时入队才能保证时间按「分钟」正确分层，互不抢先后。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(mn)　空间 O(mn)</p>
+<h3 id="代码-9">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def oranges_rotting(grid: list[list[int]]) -> int:
+    """
+    多源 BFS：所有腐烂同刻入队，逐层计时。
+    """
+    from collections import deque
+    
+    m, n = len(grid), len(grid[0])
+    q = deque()
+    fresh = 0
+    for i in range(m):
+        for j in range(n):
+            if grid[i][j] == 2:
+                q.append((i, j))
+            elif grid[i][j] == 1:
+                fresh += 1
+    if fresh == 0:
+        return 0
+    time = 0
+    while q:
+        for _ in range(len(q)):
+            i, j = q.popleft()
+            for di, dj in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
+                ni, nj = i + di, j + dj
+                if 0 <= ni < m and 0 <= nj < n and grid[ni][nj] == 1:
+                    grid[ni][nj] = 2
+                    fresh -= 1
+                    q.append((ni, nj))
+        # 如果是最后一轮的话,q为空,下一轮不用加,所以需要判断
+        if q:
+            time += 1
+    return time if fresh == 0 else -1
+</code></pre>
+<hr>
+<h2 id="第-54-题-·-课程表-LeetCode-207-🟡-中等">第 54 题 · 课程表　<code>LeetCode 207</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/course-schedule/">https://leetcode.cn/problems/course-schedule/</a></p>
+<h3 id="题目-10">题目</h3>
+<p>有 <code>numCourses</code> 门课，<code>prerequisites[i] = [a, b]</code> 表示「修 a 前必须先修 b」。判断能否修完所有课（即依赖图无环）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：numCourses = 2, prerequisites = [[1,0]]
+输出：true（先修 0 再修 1，可行）
+</code></pre>
+<h3 id="解析-·-拓扑排序（Kahn-算法）">解析 · 拓扑排序（Kahn 算法）</h3>
+<p>拓扑排序：对有向无环图 DAG，将所有顶点排成一个线性序列，使得图中任意一条边 <code>u→v</code>，<code>u</code> 都在 <code>v</code> 前面。</p>
+<p>课程依赖关系中是否存在环，如果有，无法修完；每门课是一个节点，先修关系是一条有向边；问题本质：<strong>有向图是否有环</strong>。</p>
+<p><strong>入度</strong>：指向该节点的边数。</p>
+<p>Kahn 算法核心：找到所有入度为 0 的节点，删除这些节点及其出边，重复直到没有入度为 0 的节点。如果所有节点都被删除，则无环，否则有环。</p>
+<p>建「邻接表」<code>adj</code>（b → 能解锁的 a）和「入度数组」<code>indeg</code>（每门课的先修数）。把入度为 0 的课入队，逐步「修课」：弹出一门，把它解锁的课的入度 -1，若降到 0 也入队。最终修完的课数 == 总课数则无环（可修完），否则有环。</p>
+<blockquote>
+<p>❓ 为什么能修完等价于「拓扑排序包含所有节点」？<br>
+入度 0 的课没有未满足的先修；逐个消掉后若还有课剩下来（入度永远 &gt;0），说明它们互相依赖成环。</p>
+</blockquote>
+<p><strong>流程示意</strong>（numCourses=2, pre=[[1,0]]）</p>
+<pre class=" language-language-text"><code class="language-language-text">adj: 0->[1]; indeg: [0]=0, [1]=1
+队初: [0]; 修0 -> indeg[1]=0 入队
+修1 -> done=2 == 2 -> 可修完, true ✅
+（环例 [[1,0],[0,1]]: indeg 都=1, 队列空, done=0<2 -> false）
+</code></pre>
+<blockquote>
+<p>📎 <code>defaultdict</code> 是 Python <code>collections</code> 模块中的特殊字典，区别在于：当访问不存在的 key 时，会自动创建默认值。<code>defaultdict(list)</code>：key 可以是任何可哈希的类型（不限于 str！）；value 默认是空列表 <code>[]</code>。</p>
+<p>📎 <code>deque</code> 是双端队列，支持在队列两端高效添加和删除元素：<code>deque.append()</code> 默认添加在队尾；<code>deque.appendleft()</code> 左端添加（队头）；<code>deque.pop()</code> 默认删除队尾；<code>deque.popleft()</code> 删除队头。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(V + E)　空间 O(V + E)</p>
+<h3 id="代码-10">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def can_finish(numCourses: int, prerequisites: list[list[int]]) -> bool:
+    """
+    拓扑排序：入度 0 入队，消依赖，能排完所有课即无环。
+    """
+    from collections import deque, defaultdict
+    # 入度数组：indeg[i] = 课程i还有几门先修课
+    indeg = [0] * numCourses
+    # 邻接表：adj[b] = [修完b能解锁的课程列表]
+    adj = defaultdict(list)
+
+    # 构建图
+    for a, b in prerequisites:
+        adj[b].append(a)
+        indeg[a] += 1
+    # 3. 初始化队列：所有入度为0的课程
+    temp_list = []  # 创建空列表
+    for i in range(numCourses):  # 遍历所有课程 0 到 numCourses-1
+        if indeg[i] == 0:  # 如果课程 i 的入度为0（没有先修课）
+            temp_list.append(i)  # 把课程 i 加入列表
+    q = deque(temp_list)
+
+    # BFS拓扑排序
+    # 已修课程数
+    done = 0
+    while q:
+        # 队头出
+        x = q.popleft()
+        done += 1
+        for y in adj[x]:
+            indeg[y] -= 1
+            if indeg[y] == 0:
+                # 队尾进
+                q.append(y)
+    return done == numCourses
+</code></pre>
+<hr>
+<h2 id="第-55-题-·-实现-Trie（前缀树）-LeetCode-208-🟡-中等">第 55 题 · 实现 Trie（前缀树）　<code>LeetCode 208</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/implement-trie-prefix-tree/">https://leetcode.cn/problems/implement-trie-prefix-tree/</a></p>
+<h3 id="题目-11">题目</h3>
+<p>实现一个 Trie（前缀树），支持：</p>
+<ul>
+<li><code>insert(word)</code>：插入单词</li>
+<li><code>search(word)</code>：单词是否完整存在</li>
+<li><code>startsWith(prefix)</code>：是否有以 <code>prefix</code> 为前缀的单词</li>
+</ul>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">insert("apple"); search("apple") = true; startsWith("app") = true; search("app") = false
+</code></pre>
+<h3 id="解析-·-每个节点挂-children-字典-is-end-标记">解析 · 每个节点挂 children 字典 + is_end 标记</h3>
+<p>节点结构：<code>children</code>（字符 → 子节点）、<code>is_end</code>（标记「到此为止是一个完整单词」）。</p>
+<ul>
+<li><code>insert</code>：逐字符沿 <code>children</code> 往下建节点，最后节点 <code>is_end=True</code></li>
+<li><code>search</code>：走完所有字符且末节点 <code>is_end</code> 为 <code>True</code> 才算找到</li>
+<li><code>startsWith</code>：只需走完字符即可，不要求 <code>is_end</code></li>
+</ul>
+<blockquote>
+<p>❓ 为什么 <code>search</code> 必须看 <code>is_end</code>、<code>startsWith</code> 不用？<br>
+<code>search</code> 要的是「完整单词」，插入 <code>&quot;apple&quot;</code> 后 <code>&quot;app&quot;</code> 只是路径中途，不是词；<code>startsWith</code> 只要路径存在即可。</p>
+</blockquote>
+<blockquote>
+<p>📎 前缀树：高效检索。Trie 是一种树形数据结构，高效存储和检索字符串集合。每个节点代表一个字符；根到某个节点的路径代表一个字符串；共享公共前缀的字符串共享路径。</p>
+</blockquote>
+<p><strong>复杂度</strong>：插入 / 查询 时间 O(词长)　空间 O(所有被插入字符总数)</p>
+<h3 id="代码-11">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">class Trie:
+    """
+    前缀树节点：children 字典 + is_end 标记。
+    """
+
+    def __init__(self):
+        # 值是对应的子节点
+        self.children: dict[str, "Trie"] = &#123;&#125;
+        # 是否是一个完整单词
+        self.is_end: bool = False
+
+    def insert(self, word: str) -> None:
+        """
+        逐字符建边，末节点置 is_end。
+        """
+        # 从根节点开始，所有的self都是trie对象，都是树节点
+        # self是固定的，需要可变动的指针来跟踪当前位置
+        node = self
+        for c in word:
+            # 如果字符c不存在，创建新节点，否则用已有节点
+            # if c not in node.children:
+            #     node.children[c] = Trie()
+            # node = node.children[c]
+            node = node.children.setdefault(c, Trie())
+        node.is_end = True
+
+    def search(self, word: str) -> bool:
+        """
+        走完且末节点 is_end 才是完整词。
+        """
+        node = self
+        for c in word:
+            if c not in node.children:
+                return False
+            node = node.children[c]
+        return node.is_end
+
+    def starts_with(self, prefix: str) -> bool:
+        """
+        只走完路径即可，不要求 is_end。
+        """
+        node = self
+        for c in prefix:
+            if c not in node.children:
+                return False
+            node = node.children[c]
+        return True
+</code></pre>
+<hr>
+<h2 id="第-56-题-·-全排列-LeetCode-46-🟡-中等">第 56 题 · 全排列　<code>LeetCode 46</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/permutations/">https://leetcode.cn/problems/permutations/</a></p>
+<h3 id="题目-12">题目</h3>
+<p>给定不含重复数字的数组 <code>nums</code>，返回其所有不重复的「全排列」。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,2,3]
+输出：6 个排列（[[1,2,3],[1,3,2],[2,1,3],...]）
+</code></pre>
+<h3 id="解析-·-回溯-used-标记">解析 · 回溯 + used 标记</h3>
+<p>用一个 <code>used</code> 布尔数组标记「当前排列里已用过」的元素。DFS 每次从未用的元素里挑一个加入 <code>path</code>，到底（<code>len(path)==n</code>）收集一份，回溯时把 <code>used</code> 和 <code>path</code> 都恢复。</p>
+<blockquote>
+<p>❓ 为什么同层不能重复用同一元素？<br>
+全排列要求每个位置数字不同；<code>used</code> 标记保证一个元素在一条路径里只出现一次，自然生成所有排列。</p>
+</blockquote>
+<blockquote>
+<p>📌 对于 n 个不同元素，全排列数量为 <code>n!</code>（n 的阶乘）。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n! · n)（全排列数 × 构造）　空间 O(n)（递归栈 + <code>path</code>）</p>
+<h3 id="代码-12">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def permute(nums: list[int]) -> list[list[int]]:
+    """
+    回溯：used 标记已用，到底收集排列。
+    """
+    # path表示当前正在构建的排列
+    res, path, used = [], [], [False] * len(nums)
+
+    def dfs():
+        # 终止条件：当排列长度 = 原数组长度
+        if len(path) == len(nums):
+            # res中添加的是path的复制
+            res.append(path[:])
+            return
+        # 遍历所有元素
+        for i in range(len(nums)):
+            # 跳过已使用元素
+            if used[i]:
+                continue
+            # 选择
+            used[i] = True
+            path.append(nums[i])
+            # 递归进入下一层
+            dfs()
+            # 回溯
+            path.pop()
+            used[i] = False
+    dfs()
+    return res
+</code></pre>
+<hr>
+<h2 id="第-57-题-·-子集-LeetCode-78-🟡-中等">第 57 题 · 子集　<code>LeetCode 78</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/subsets/">https://leetcode.cn/problems/subsets/</a></p>
+<h3 id="题目-13">题目</h3>
+<p>给定整数数组 <code>nums</code>（无重复），返回其所有子集（幂集）。解集不能含重复子集。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,2,3]
+输出：8 个子集（[[],[1],[2],[3],[1,2],...]）
+</code></pre>
+<h3 id="解析-·-回溯，每个元素「选-不选」">解析 · 回溯，每个元素「选 / 不选」</h3>
+<p>用 <code>start</code> 索引避免重复：DFS 从 <code>start</code> 起，对每个元素有「选它进入 path」和「不选」两种分支。进入时发现「当前 path」就是子集，收集。用 <code>start</code> 推进保证子集不重复（<code>[1,2]</code> 与 <code>[2,1]</code> 视为同个只生成一次）。</p>
+<blockquote>
+<p>❓ 为什么每到一个节点就收集、且用 <code>start</code> 索引？<br>
+空集、每个中间状态都是合法子集，所以每步都收。若不用 <code>start</code> 而从 0 重新选，会生成 <code>[1,2]</code> 和 <code>[2,1]</code> 重复；<code>start</code> 保证只按「递增下标」组合。</p>
+</blockquote>
+<blockquote>
+<p>📌 对于 n 个元素，子集总数为 <code>2^n</code>（每个元素都有「选」或「不选」两种可能）。从每一个位置开始，只能选择当前位置及之后的数，然后递归进入下一层，只能选择更后面的数……</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(2ⁿ)（子集总数）　空间 O(n)</p>
+<h3 id="代码-13">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def subsets(nums: list[int]) -> list[list[int]]:
+    """
+    回溯：start 索引推进，每到一个状态即收集子集。
+    """
+
+    res, path = [], []
+
+    def dfs(start):
+        # 收集当前子集（每个状态都是合法子集）
+        res.append(path[:])
+        # 从start开始遍历，避免重复
+        for i in range(start, len(nums)):
+            # 选择nums[i]
+            path.append(nums[i])
+            # 递归下一层 不可重复选 所以传递i+1
+            dfs(i + 1)
+            # 回溯
+            path.pop()
+
+    dfs(0)
+    return res
+</code></pre>
+<hr>
+<h2 id="第-58-题-·-电话号码的字母组合-LeetCode-17-🟡-中等">第 58 题 · 电话号码的字母组合　<code>LeetCode 17</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/letter-combinations-of-a-phone-number/">https://leetcode.cn/problems/letter-combinations-of-a-phone-number/</a></p>
+<h3 id="题目-14">题目</h3>
+<p>手机按键上数字映射若干字母（2=abc, 3=def, …）。给定仅含 2-9 的数字串，返回所有可能的字母组合。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：digits = "23"
+输出：["ad","ae","af","bd","be","bf","cd","ce","cf"]（9 个）
+</code></pre>
+<h3 id="解析-·-回溯，逐位选字母">解析 · 回溯，逐位选字母</h3>
+<p><code>digit → letters</code> 映射。DFS 用一个索引 <code>i</code> 指示「正在拼第几位」：到 <code>i==len(digits)</code> 时收集当前串 <code>s</code>；否则对 <code>digits[i]</code> 对应的每个字母，递归 <code>dfs(i+1, s+字母)</code>。</p>
+<blockquote>
+<p>❓ 为什么空输入返回 <code>[]</code>？<br>
+题目约定空串的组合是 <code>[]</code>（不是 <code>[&quot;&quot;]</code>），按 LeetCode 定义处理边界。</p>
+</blockquote>
+<p><strong>流程示意</strong>（digits=“23”）</p>
+<pre class=" language-language-text"><code class="language-language-text">i=0 '2': a/b/c
+ i=1 '3': 接 d/e/f -> ad,ae,af / bd,be,bf / cd,ce,cf
+共 3×3=9 个 ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(3^L · L)（L=位数，每位最多 4 字母）　空间 O(L)</p>
+<h3 id="代码-14">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def letter_combinations(digits: str) -> list[str]:
+    """
+    回溯：逐位映射字母拼接。
+    """
+    if not digits:
+        return []
+    mp = &#123;"2": "abc", "3": "def", "4": "ghi", "5": "jkl", "6": "mno", "7": "pqrs", "8": "tuv", "9": "wxyz"&#125;
+    res = []
+
+    def dfs(i, s):
+        # i表示要处理的数字的索引，i=len时说明已经处理完毕
+        if len(s) == len(digits):
+            res.append(s)
+            return
+        for c in mp[digits[i]]:
+            dfs(i + 1, s + c)
+
+    dfs(0, "")
+    return res
+</code></pre>
+<hr>
+<h2 id="第-59-题-·-组合总和-LeetCode-39-🟡-中等">第 59 题 · 组合总和　<code>LeetCode 39</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/combination-sum/">https://leetcode.cn/problems/combination-sum/</a></p>
+<h3 id="题目-15">题目</h3>
+<p>给定无重复元素的候选数组 <code>candidates</code> 和目标 <code>target</code>，找出所有「和为 target」的组合。<code>candidates</code> 中每个数字「可无限次使用」，解集不含重复组合。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：candidates = [2,3,6,7], target = 7
+输出：[[2,2,3],[7]]
+</code></pre>
+<h3 id="解析-·-回溯，可重复使用-start-去重">解析 · 回溯，可重复使用 + start 去重</h3>
+<p>DFS 带 <code>start</code> 索引和剩余值 <code>remain</code>：每次从 <code>start</code> 起选候选（可重复选同一数字故递归传 <code>i</code> 而非 <code>i+1</code>），把候选加入 <code>path</code>、<code>remain</code> 减它；<code>remain==0</code> 收集；<code>remain&lt;0</code> 剪枝。</p>
+<blockquote>
+<p>❓ 为什么传 <code>i</code> 而不是 <code>i+1</code>？<br>
+题意允许重复用同一候选（如 2+2+3），所以递归时下标不前进，仍能选到当前这个数；<code>start</code> 索引的作用只是「避免生成顺序不同的重复组合」（如 <code>[2,3]</code> 和 <code>[3,2]</code>）。</p>
+</blockquote>
+<p><strong>流程示意</strong>（[2,3,6,7], target=7）</p>
+<pre class=" language-language-text"><code class="language-language-text">选2: remain=5; 选2: remain=3; 选2: remain=1; 选2: remain=-1 剪
+                      选3: remain=0 -> [2,2,3] 收集
+         选3: remain=2; 选2: remain=0 -> [2,3,2]? 因 start 推进不会重复, 实际走 [2,3] 分支不会回头选2 生成[2,3,2]
+选7: remain=0 -> [7] 收集
+结果 [[2,2,3],[7]] ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(2ⁿ)（最坏）　空间 O(n)</p>
+<h3 id="代码-15">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def combination_sum(candidates: list[int], target: int) -> list[list[int]]:
+    """
+    回溯：候选可重复（传 i），start 去重，超和目标剪枝。
+    """
+    res, path = [], []
+    # start: 在当前递归层从candidates的哪个索引开始选择元素
+    def dfs(start, remain):
+        if remain == 0:
+            res.append(path[:])
+            return
+        if remain < 0:
+            return
+        for i in range(start, len(candidates)):
+            path.append(candidates[i])
+            dfs(i, remain - candidates[i])
+            path.pop()
+
+    dfs(0, target)
+    return res
+</code></pre>
+<hr>
+<h2 id="第-60-题-·-括号生成-LeetCode-22-🟡-中等">第 60 题 · 括号生成　<code>LeetCode 22</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/generate-parentheses/">https://leetcode.cn/problems/generate-parentheses/</a></p>
+<h3 id="题目-16">题目</h3>
+<p>生成所有 n 对括号的「合法组合」（左右括号各 n 个，且任意前缀左括号数 &gt;= 右括号数）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：n = 3
+输出：["((()))","(()())","(())()","()(())","()()()"]（5 个）
+</code></pre>
+<h3 id="解析-·-回溯，用-open-close-计数约束">解析 · 回溯，用 open/close 计数约束</h3>
+<p>递归构造串 <code>s</code>，参数 <code>op</code>（已用左括号数）、<code>cl</code>（已用右括号数）：</p>
+<ul>
+<li><code>op &lt; n</code>：可加左括号</li>
+<li><code>cl &lt; op</code>：可加右括号（保证右不超左，合法）</li>
+</ul>
+<p>到 <code>len(s)==2n</code> 收集。</p>
+<p><strong>复杂度</strong>：时间 O(第 n 个卡特兰数)（约 4ⁿ / n^1.5）　空间 O(n)</p>
+<h3 id="代码-16">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def generate_parentheses(n: int) -> list[str]:
+    """
+    回溯：op<n 加左、cl<op 加右，到 2n 收集。
+    """
+    res = []
+
+    def dfs(s, op, cl):
+        if len(s) == 2 * n:
+            res.append(s)
+            return
+        if op < n:
+            dfs(s + "(", op + 1, cl)
+        if cl < op:
+            dfs(s + ")", op, cl + 1)
+
+    dfs("", 0, 0)
+    return res
+</code></pre>
+<hr>
+<h2 id="第-61-题-·-单词搜索-LeetCode-79-🟡-中等">第 61 题 · 单词搜索　<code>LeetCode 79</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/word-search/">https://leetcode.cn/problems/word-search/</a></p>
+<h3 id="题目-17">题目</h3>
+<p>给定一个 m×n 字母矩阵 <code>board</code> 和一个单词 <code>word</code>，判断 <code>word</code> 是否能在矩阵中按「相邻格子（上下左右）」连成（同一格子不能重复使用）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：board 含 "ABCE/SFCS/ADEE"，word = "ABCCED"
+输出：true
+</code></pre>
+<h3 id="解析-·-网格-DFS-回溯（visited-防回头）">解析 · 网格 DFS + 回溯（visited 防回头）</h3>
+<p>枚举每个起点 <code>(i,j)</code>，从该点 DFS 向四个方向匹配 <code>word</code> 的第 k 个字符：</p>
+<ul>
+<li>若 k 走到 <code>word</code> 末尾，说明全匹配，成功</li>
+<li>当前格字符不符、越界、已访问则回溯</li>
+</ul>
+<p>用一个临时标记（如 <code>'#'</code>）占住当前格防止走回头，DFS 退出时还原。</p>
+<blockquote>
+<p>❓ 为什么要用 visited / 临时标记？<br>
+单词路径不能重复走同一格；若不标记，DFS 会沿原路返回导致死循环或错误匹配，回溯时还原是为了让别的起点能再用该格。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(mn · 4^L)（L=词长，每步最多 4 方向）　空间 O(L)（递归栈）</p>
+<h3 id="代码-17">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def exist(board: list[list[str]], word: str) -> bool:
+    """
+    枚举起点 + 四方向 DFS 回溯，临时标记防回头。
+    """
+    m, n = len(board), len(board[0])
+
+    def dfs(i, j, k):
+        if k == len(word):
+            return True
+        if not (0 <= i < m and 0 <= j < n) or board[i][j] != word[k]:
+            return False
+        board[i][j] = "#"
+        for di, dj in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
+            # 某个方向找到了
+            if dfs(i + di, j + dj, k + 1):
+                # 恢复现场
+                board[i][j] = word[k]
+                # 向上传递成功信息
+                return True
+        # 四个方向都失败    
+        board[i][j] = word[k]
+        return False
+
+    for i in range(m):
+        for j in range(n):
+            if dfs(i, j, 0):
+                return True
+    return False
+</code></pre>
+<hr>
+<h2 id="第-62-题-·-分割回文串-LeetCode-131-🟡-中等">第 62 题 · 分割回文串　<code>LeetCode 131</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/palindrome-partitioning/">https://leetcode.cn/problems/palindrome-partitioning/</a></p>
+<h3 id="题目-18">题目</h3>
+<p>给你一个字符串 <code>s</code>，把 <code>s</code> 分割成若干子串，使「每个子串都是回文」。返回所有可能的分割方案。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：s = "aab"
+输出：[["a","a","b"],["aa","b"]]
+</code></pre>
+<h3 id="解析-·-回溯，从起点切前缀">解析 · 回溯，从起点切前缀</h3>
+<p>DFS 带 <code>start</code> 索引（当前处理到 <code>s</code> 的哪一位）。枚举「以 <code>start</code> 开头的每一种前缀」：若前缀是回文，就把它加入 <code>path</code>，递归处理剩余部分 <code>s[i:]</code>；到底（<code>start==len</code>）收集 <code>path</code>。</p>
+<blockquote>
+<p>❓ 为什么用 <code>start</code> 索引而不是直接在 <code>path</code> 上切？<br>
+<code>start</code> 明确标出「未处理部分的起点」，保证不重不漏地尝试所有切分点；回文判断用 <code>s[start:i]</code> 的切片。</p>
+</blockquote>
+<blockquote>
+<p>📌 典型的组合问题：需要在字符串的每个位置决定切还是不切，穷举每种切分方案，保留每段都是回文的方案。<br>
+回溯三要素：① 路径 ② 选择列表 ③ 结束条件（当前位置达到字符串末尾）。<br>
+给定一个起点 <code>start</code>，从 <code>start</code> 开始，枚举所有可能的第一个分段落地 <code>i</code>；如果 <code>s[start:i]</code> 是回文，就把它当作前段，然后递归处理剩下的 <code>s[i:]</code>。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(2ⁿ · n)（最坏每点都切，回文判断 O(n)）　空间 O(n)</p>
+<h3 id="代码-18">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def partition(s: str) -> list[list[str]]:
+    """
+    回溯：start 起枚举回文前缀，收集切分。
+    """
+
+    res, path = [], []
+
+    def is_pal(x):
+        # 判断回文：正反读都一样
+        # 字符串切片 字符串[起始位置:结束位置:步长]
+        # 起始位置：省略，表示从字符串开头
+        # 结束位置：省略，表示到字符串结尾
+        # 步长：-1，表示从右向左逐个字符取值
+        return x == x[::-1]
+
+    def dfs(start):
+        # 结束条件
+        if start == len(s):
+            res.append(path[:])
+            return
+        # 枚举所有可能的前缀
+        # len + 1是因为切片最后开区间 + range最后开区间
+        for i in range(start + 1, len(s) + 1):
+            # 是回文
+            if is_pal(s[start:i]):
+                # 选择
+                path.append(s[start:i])
+                # 递归处理剩余部分
+                dfs(i)
+                path.pop()
+    dfs(0)
+    return res
+</code></pre>
+<hr>
+<h1>Day07 · 二分 / 栈 / 堆 / 贪心 / DP</h1>
+<h2 id="第-65-题-·-搜索二维矩阵-LeetCode-74-🟡-中等">第 65 题 · 搜索二维矩阵　<code>LeetCode 74</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/search-a-2d-matrix/">https://leetcode.cn/problems/search-a-2d-matrix/</a></p>
+<h3 id="题目-19">题目</h3>
+<p>矩阵每行升序，且「每行首元素 &gt; 上一行末元素」（整体可拉平成一条升序）。判断 <code>target</code> 是否在其中。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：matrix = [[1,2,3],[4,5,6],[7,8,9]], target = 3 -> true
+</code></pre>
+<h3 id="解析-·-拉平成一维-二分">解析 · 拉平成一维 + 二分</h3>
+<p>把矩阵当作长度 <code>m*n</code> 的一维数组二分：<code>mid</code> 映射到二维坐标 <code>row = mid // n</code>, <code>col = mid % n</code>。比较该位置值与 <code>target</code>，标准二分。</p>
+<p><strong>复杂度</strong>：时间 O(log(mn))　空间 O(1)</p>
+<h3 id="代码-19">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def search_matrix(nums: list[list[int]], target: int) -> bool:
+    """
+    矩阵当一维二分，mid 映射 (mid//n, mid%n)。
+    """
+    if not nums or not nums[0]:
+        return False
+    m, n = len(nums), len(nums[0])
+    l, r = 0, m * n - 1
+    while l <= r:
+        mid = (l + r) // 2
+        v = nums[mid // n][mid % n]
+        if v == target:
+            return True
+        elif v < target:
+            l = mid + 1
+        else:
+            r = mid - 1
+    return False
+</code></pre>
+<hr>
+<h2 id="第-66-题-·-查找区间-LeetCode-34-🟡-中等">第 66 题 · 查找区间　<code>LeetCode 34</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/">https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/</a></p>
+<h3 id="题目-20">题目</h3>
+<p>升序数组 <code>nums</code> 中，找 <code>target</code> 的「起始和结束」下标；若没有返回 <code>[-1,-1]</code>。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [5,7,7,8,8,10], target = 8
+输出：[3,4]
+</code></pre>
+<h3 id="解析-·-两次二分（lower-bound-upper-bound）">解析 · 两次二分（lower_bound / upper_bound）</h3>
+<ul>
+<li>下界 <code>lower</code>：找「第一个 &gt;= target」的位置（等于时收缩右边界 <code>r=m-1</code>）</li>
+<li>上界 <code>upper</code>：找「最后一个 &lt;= target」的位置（等于时收缩左边界 <code>l=m+1</code>，返回 <code>r</code>）</li>
+</ul>
+<p>先求 <code>lower</code>，若越界或值不符直接 <code>[-1,-1]</code>，否则返回 <code>[lower, upper]</code>。</p>
+<blockquote>
+<p>❓ 为什么下界用 <code>&gt;=</code>、上界用 <code>&lt;=</code>？<br>
+下界要停在最左的 target，所以「等于 target 仍往左找」用 <code>&gt;=</code>；上界要停在最右的 target，所以「等于 target 仍往右找」用 <code>&lt;=</code>。</p>
+</blockquote>
+<blockquote>
+<p>⚠️ 注意边界条件的判断：<code>l</code> 可能会越界。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(log n)　空间 O(1)</p>
+<h3 id="代码-20">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def search_range(nums: list[int], target: int) -> list[int]:
+    """
+    两次二分：lower_bound 取首、upper_bound 取尾。
+    """
+    # 找第一个>=target的位置
+    def lower():
+        l, r = 0, len(nums) - 1
+        while l <= r:
+            m = (l + r) // 2
+            if nums[m] >= target:
+                # 当前值太大，尝试往左边找更小的
+                r = m - 1
+            else:
+                l = m + 1
+        return l
+
+    # 找第一个<=target的值
+    def upper():
+        l, r = 0, len(nums) - 1
+        while l <= r:
+            m = (l + r) // 2
+            if nums[m] <= target:
+                # 当前值太小，尝试往右找更大的
+                l = m + 1
+            else:
+                r = m - 1
+        return r
+
+    lo = lower()
+    # 先检查是否越界：target比数组中的值都大
+    # target在数组范围内，但不存在时需要判断值是否匹配
+    if lo >= len(nums) or nums[lo] != target:
+        return [-1, -1]
+    return [lo, upper()]
+</code></pre>
+<hr>
+<h2 id="第-67-题-·-搜索旋转排序数组-LeetCode-33-🟡-中等">第 67 题 · 搜索旋转排序数组　<code>LeetCode 33</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/search-in-rotated-sorted-array/">https://leetcode.cn/problems/search-in-rotated-sorted-array/</a></p>
+<h3 id="题目-21">题目</h3>
+<p>给一个「在某点旋转过」的有序数组（无重复），如 <code>[4,5,6,7,0,1,2]</code>，在 O(log n) 内找 <code>target</code>，返回下标或 -1。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [4,5,6,7,0,1,2], target = 0
+输出：4
+</code></pre>
+<h3 id="解析-·-二分，先判「哪半段有序」">解析 · 二分，先判「哪半段有序」</h3>
+<p><code>mid</code> 把数组分成两半，至少有一半是有序的：</p>
+<ul>
+<li>若 <code>[l, mid]</code> 有序（<code>nums[l] &lt;= nums[mid]</code>）：若 <code>target</code> 落在 <code>[nums[l], nums[mid])</code> 内，搜左半；否则搜右半</li>
+<li>否则右半 <code>[mid, r]</code> 有序，同理判断 <code>target</code> 是否在那半</li>
+</ul>
+<blockquote>
+<p>❓ 为什么必须「先判断有序半段」？<br>
+旋转数组无单调性，但每次 <code>mid</code> 必切出一段完全有序的区间；只有先确认哪段有序，才能用「target 是否在其中」决定收缩方向。</p>
+</blockquote>
+<p><strong>流程示意</strong>（[4,5,6,7,0,1,2], target=0）</p>
+<pre class=" language-language-text"><code class="language-language-text">l=0,r=6,m=3: nums[3]=7, [0,3]有序(4..7); 0 不在[4,7) -> 搜右 l=4
+l=4,r=6,m=5: nums[5]=1, [4,5]有序(0,1); 0 不在? [nums[4]=0,1) 含0 -> 搜左 r=4
+l=4,r=4,m=4: nums[4]=0==target -> 返回 4 ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(log n)　空间 O(1)</p>
+<h3 id="代码-21">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def search(nums: list[int], target: int) -> int:
+    """
+    二分：每次先判有序半段，再决定是否落在其中。
+    """
+    l, r = 0, len(nums) - 1
+    while l <= r:
+        m = (l + r) // 2
+        if nums[m] == target:
+            return m
+        # 判断左半段有序
+        if nums[l] <= nums[m]:
+            # 此时正常收缩边界
+            # 需要保证target在左边范围内
+            if nums[l] <= target < nums[m]:
+                r = m - 1
+            else:
+                l = m + 1
+        # 否则右半段有序，正常收缩边界
+        else:
+            if nums[m] < target <= nums[r]:
+                l = m + 1
+            else:
+                r = m - 1
+    return -1
+</code></pre>
+<hr>
+<h2 id="第-68-题-·-旋转排序数组最小值-LeetCode-153-🟡-中等">第 68 题 · 旋转排序数组最小值　<code>LeetCode 153</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/">https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/</a></p>
+<h3 id="题目-22">题目</h3>
+<p>给「旋转过的有序数组（无重复）」，求其中的最小值（要求 O(log n)）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [3,4,5,1,2]
+输出：1
+</code></pre>
+<h3 id="解析-·-二分，比较-mid-与右端">解析 · 二分，比较 mid 与右端</h3>
+<ul>
+<li>若 <code>nums[mid] &gt; nums[r]</code>：最小值一定在「右半（不含 mid，因为 mid 不是最小）」，<code>l = m+1</code></li>
+<li>否则：最小值在「左半含 mid」，<code>r = m</code></li>
+</ul>
+<p>循环到 <code>l==r</code> 时 <code>nums[l]</code> 即最小。</p>
+<blockquote>
+<p>⚠️ 注意循环条件中没有 <code>=</code>。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(log n)　空间 O(1)</p>
+<h3 id="代码-22">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def find_min(nums: list[int]) -> int:
+    """
+    二分：mid>右端则最小值在右，否则在左含 mid。
+    """
+    l, r = 0, len(nums) - 1
+    while l < r:
+        m = (l + r) // 2
+        if nums[m] > nums[r]:
+            l = m + 1
+        else:
+            r = m
+    return nums[l]
+</code></pre>
+<hr>
+<h2 id="第-71-题-·-最小栈-LeetCode-155-🟡-中等">第 71 题 · 最小栈　<code>LeetCode 155</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/min-stack/">https://leetcode.cn/problems/min-stack/</a></p>
+<h3 id="题目-23">题目</h3>
+<p>设计一个栈，除 <code>push</code>/<code>pop</code>/<code>top</code> 外，还要支持 <code>getMin()</code> —— 在 O(1) 时间内返回栈中最小元素。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：push(-2), push(0), push(-3), getMin()=-3, pop(), top()=0, getMin()=-2
+</code></pre>
+<h3 id="解析-·-栈里存「-值-当前最小值-」元组（法一）">解析 · 栈里存「(值, 当前最小值)」元组（法一）</h3>
+<p><code>push(x)</code> 时：新最小值 = <code>min(x, 栈顶的最小值)</code>（栈空则就是 x），把 <code>(x, 新最小)</code> 入栈。这样每个元素都「随身携带」截至它为止的最小值，<code>pop</code> 后不丢信息，<code>getMin</code> 直接取栈顶的第二个分量。</p>
+<blockquote>
+<p>💡 另一种算法：辅助栈（见下方实现）。</p>
+</blockquote>
+<p><strong>复杂度</strong>：<code>push</code>/<code>pop</code>/<code>top</code>/<code>getMin</code> 均为 O(1)　空间 O(n)</p>
+<h3 id="代码-23">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python"># 法一：栈里存 (值, 当前最小值)
+# class MinStack:
+#     def __init__(self):
+#         self.st: list[tuple[int, int]] = []
+#     def push(self, val: int) -> None:
+#         m = val if not self.st else min(val, self.st[-1][1])
+#         self.st.append((val, m))
+#     def pop(self) -> None:
+#         self.st.pop()
+#     def top(self) -> int:
+#         return self.st[-1][0]
+#     def get_min(self) -> int:
+#         return self.st[-1][1]
+
+# 法二：辅助栈
+class MinStack:
+    def __init__(self):
+        self.main = []
+        self.min = []
+    def push(self, x: int):
+        self.main.append(x)
+        # 这里第一个条件是处理空栈的情况
+        # 第二个是非空栈
+        if not self.min or x <= self.min[-1]:
+            self.min.append(x)
+    def pop(self):
+        val = self.main.pop()
+        if self.min and val == self.min[-1]:
+            self.min.pop()
+    def top(self):
+        return self.main[-1]
+    def getMin(self):
+        return self.min[-1]
+</code></pre>
+<hr>
+<h2 id="第-72-题-·-字符串解码-LeetCode-394-🟡-中等">第 72 题 · 字符串解码　<code>LeetCode 394</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/decode-string/">https://leetcode.cn/problems/decode-string/</a></p>
+<h3 id="题目-24">题目</h3>
+<p>解码形如 <code>k[encoded_string]</code> 的字符串：方括号内子串重复 k 次，可嵌套。返回解码后的原串。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：s = "3[a]2[bc]"
+输出："aaabcbc"
+输入："3[a2[c]]" -> "accaccacc"
+</code></pre>
+<h3 id="解析-·-栈（遇-存档，遇-结算）">解析 · 栈（遇 <code>[</code> 存档，遇 <code>]</code> 结算）</h3>
+<p>用一个栈保存「(之前已累积的串, 倍数)」。遍历字符：</p>
+<ul>
+<li>数字：可能多位，累积到 <code>num</code></li>
+<li>字母：追加到当前串 <code>cur</code></li>
+<li><code>'['</code>：把 <code>(cur, num)</code> 入栈，<code>cur</code>、<code>num</code> 清零，准备读括号内新串</li>
+<li><code>']'</code>：弹出 <code>(prev, k)</code>，<code>cur = prev + cur * k</code>（把括号内串重复 k 次接到之前串后）</li>
+</ul>
+<blockquote>
+<p>📌 本质：处理嵌套结构，需要栈 —— ① 记住外层信息（进入内层前）② 独立处理内层（不干扰外层）③ 回到外层继续（处理完内层后）。<br>
+<code>[</code> 是进入内层的标志，这时需要记住外层已有的数字和字符串（入栈）；<code>cur</code> 和 <code>num</code> 清零是因为要独立处理内层，不能让内层的内容污染外层的状态。<code>]</code> 表示内层结束，需要取出外层 <code>prev</code> 字符串和 <code>k</code>（重复次数），把内存重复 k 次，接到 <code>prev</code> 后面。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(解码后总长)　空间 O(n)</p>
+<h3 id="代码-24">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def decode_string(s: str) -> str:
+    
+    stack = []
+    cur = ""
+    num = 0
+    for c in s:
+        if c.isdigit():
+            num = num * 10 + int(c)
+        elif c == "[":
+            stack.append((cur, num))
+            cur = ""
+            num = 0
+        elif c == "]":
+            prev, k = stack.pop()
+            cur = prev + cur * k
+        else:
+            cur += c
+    return cur
+</code></pre>
+<hr>
+<h2 id="第-73-题-·-每日温度-LeetCode-739-🟡-中等">第 73 题 · 每日温度　<code>LeetCode 739</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/daily-temperatures/">https://leetcode.cn/problems/daily-temperatures/</a></p>
+<h3 id="题目-25">题目</h3>
+<p>给定一个温度列表 <code>temperatures</code>，返回数组 <code>answer</code>，<code>answer[i]</code> 表示「还要等多少天」才出现比第 i 天更高的温度；若之后没有则记 0。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：[73,74,75,71,69,72,76,73]
+输出：[1,1,4,2,1,1,0,0]
+</code></pre>
+<h3 id="解析-·-单调递减栈（存「温度-下标」）">解析 · 单调递减栈（存「温度, 下标」）</h3>
+<p>遍历温度，栈维持「递减」。对当前温度 <code>x</code>：只要它比栈顶温度高，就弹出栈顶，答案 = 当前下标 - 栈顶下标（等了多少天）；<code>x</code> 入栈。这样每个温度被弹出时，正好是「它后面第一个比它高的温度」结算了它。</p>
+<p><strong>复杂度</strong>：时间 O(n)（每元素入出栈各一次）　空间 O(n)</p>
+<h3 id="代码-25">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def daily_temperatures(t: list[int]) -> list[int]:
+    """
+    递减栈存 (温度,下标)，遇更高则结算天数。
+    """
+    res = [0] * len(t)
+    st = []
+    for i, x in enumerate(t):
+        # 需要持续判断当前元素是否比之前的栈内元素大
+        # 而不是if一次性判断
+        while st and x > st[-1][0]:
+            tv, ti = st.pop()
+            res[ti] = i - ti
+        st.append((x, i))
+    return res
+</code></pre>
+<hr>
+<h2 id="第-75-题-·-数组中的第-K-个最大元素-LeetCode-215-🟡-中等">第 75 题 · 数组中的第 K 个最大元素　<code>LeetCode 215</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/kth-largest-element-in-an-array/">https://leetcode.cn/problems/kth-largest-element-in-an-array/</a></p>
+<h3 id="题目-26">题目</h3>
+<p>在未排序数组中找到「第 k 大」的元素（注意不是第 k 个不同元素，重复值也算排名）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [3,2,1,5,6,4], k = 2
+输出：5
+</code></pre>
+<h3 id="解析-·-通用解法-——-排序取倒数第-k">解析 · 通用解法 —— 排序取倒数第 k</h3>
+<p>最简单稳健：直接排序，第 k 大 = 排序后索引 <code>n-k</code>（0-based）。时间 O(n log n)。（最优是快速选择 / 堆 O(n)，但排序版面试最不容易写错，先保证对。）</p>
+<p><strong>复杂度</strong>：排序版 O(n log n)　空间 O(1)（原地排序）</p>
+<h3 id="代码-26">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def find_kth_largest(nums: list[int], k: int) -> int:
+    """
+    排序取倒数第 k 个元素（n-k 下标）。
+    """
+    return sorted(nums)[-k]
+</code></pre>
+<hr>
+<h2 id="第-76-题-·-前-K-个高频元素-LeetCode-347-🟡-中等">第 76 题 · 前 K 个高频元素　<code>LeetCode 347</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/top-k-frequent-elements/">https://leetcode.cn/problems/top-k-frequent-elements/</a></p>
+<h3 id="题目-27">题目</h3>
+<p>给定整数数组和 <code>k</code>，返回其中出现频率「最高的前 k 个元素」（顺序不限）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,1,1,2,2,3], k = 2
+输出：[1,2]（频率 3、2 最高）
+</code></pre>
+<h3 id="解析-·-计数后排序">解析 · 计数后排序</h3>
+<p>用 <code>Counter</code> 统计频率，按频率降序排序后取前 <code>k</code> 个。</p>
+<p><strong>复杂度</strong>：时间 O(n log k)　空间 O(n)</p>
+<h3 id="代码-27">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def top_k_frequent(nums: list[int], k: int) -> list[int]:
+    """
+    计数后按频率取前 k。
+    """
+    from collections import Counter
+    d = Counter(nums)
+    temp = sorted(d.items(), key=lambda x: x[1], reverse=True)[:k]
+    return [x[0] for x in temp]
+</code></pre>
+<hr>
+<h2 id="第-79-题-·-跳跃游戏-LeetCode-55-🟡-中等">第 79 题 · 跳跃游戏　<code>LeetCode 55</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/jump-game/">https://leetcode.cn/problems/jump-game/</a></p>
+<h3 id="题目-28">题目</h3>
+<p>数组 <code>nums</code> 中，<code>nums[i]</code> 表示「在位置 i 最远能跳 <code>nums[i]</code> 步」。判断能否从下标 0 跳到末尾。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [2,3,1,1,4] -> true；[3,2,1,0,4] -> false
+</code></pre>
+<h3 id="解析-·-贪心，维护「最远可达」">解析 · 贪心，维护「最远可达」</h3>
+<p>遍历每个位置 <code>i</code>，维护 <code>farthest</code> = 能到达的最远下标。每步 <code>farthest = max(farthest, i + nums[i])</code>。若某时刻 <code>i &gt; farthest</code>（当前位置已超出可达范围），说明跳不到这、更到不了末尾，返回 <code>false</code>；若能一直 <code>i &lt;= farthest</code> 走到末尾则 <code>true</code>。</p>
+<blockquote>
+<p>❓ 为什么 <code>i &gt; farthest</code> 就直接 <code>false</code>？<br>
+<code>farthest</code> 是「当前能覆盖到的边界」，<code>i</code> 比它还大说明中间断档了，从 0 出发任何跳法都过不去。</p>
+</blockquote>
+<blockquote>
+<p>📌 不需要知道具体的跳跃路径，只需要知道从起点出发，最远能达到哪里。如果位置 <code>i</code> 可达，那么从 0 到 <code>i</code> 的所有位置都是可达的；在这些可达位置中，我们能跳到的最远位置就是 <code>farthest</code>。贪心策略：每一步都选择能跳到最远的位置，维护这个最远距离。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(1)</p>
+<h3 id="代码-28">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def can_jump(nums: list[int]) -> bool:
+    """
+    维护最远可达，断档即不可达。
+    """
+    farthest = 0
+    for i, x in enumerate(nums):
+        # 当前下标位置比最远到达的位置还大 说明最远也到不了i
+        if i > farthest:
+            return False
+        farthest = max(farthest, i + x)
+    return True
+</code></pre>
+<hr>
+<h2 id="第-80-题-·-跳跃游戏-II-LeetCode-45-🟡-中等">第 80 题 · 跳跃游戏 II　<code>LeetCode 45</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/jump-game-ii/">https://leetcode.cn/problems/jump-game-ii/</a></p>
+<h3 id="题目-29">题目</h3>
+<p>同跳跃游戏，但保证「一定能到末尾」，求「最少跳跃次数」。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [2,3,1,1,4]
+输出：2（跳到 下标1 再跳到 下标4，两步）
+</code></pre>
+<h3 id="解析-·-贪心，按「跳跃区间」计步">解析 · 贪心，按「跳跃区间」计步</h3>
+<p>维护 <code>end</code>（当前这一跳能覆盖的右边界）和 <code>farthest</code>（遍历中能到的更远边界）。每走一步 <code>i</code>：更新 <code>farthest</code>；当 <code>i</code> 到达 <code>end</code>（当前跳的区间用尽），必须再跳一次（<code>jumps++</code>），并把 <code>end</code> 更新为 <code>farthest</code>。</p>
+<blockquote>
+<p>❓ 为什么 <code>end</code> 到时才 <code>jumps++</code>？<br>
+<code>end</code> 是当前跳跃区间的边界；每跨过一个 <code>end</code> 意味着「当前这一跳的覆盖用完了，得启程下一跳」，此时把 <code>end</code> 推到已知最远 <code>farthest</code>，步数 +1。</p>
+</blockquote>
+<blockquote>
+<p>📌 <code>end</code> 表示该次跳跃能够覆盖的范围，<code>far</code> 表示覆盖范围内能够达到的最远距离，从而找到下次跳跃覆盖的范围。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(1)</p>
+<h3 id="代码-29">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def jump(nums: list[int]) -> int:
+    """
+    跳跃区间：跨过 end 就跳一次，end 推到 farthest。
+    """
+    jumps = farthest = end = 0
+    # 当跳跃到最后一个位置len(nums)-1时不需要再判断是否能到终点，已经到了
+    # 所以i取到len(nums)-2即可
+    for i in range(len(nums) - 1):
+        # 更新从当前位置能达到的最远位置
+        farthest = max(farthest, i + nums[i])
+        # 达到当前跳跃区的边界时
+        if i == end:
+            jumps += 1
+            # 更新下一跳的边界
+            end = farthest
+    return jumps
+</code></pre>
+<hr>
+<h2 id="第-81-题-·-划分字母区间-LeetCode-763-🟡-中等">第 81 题 · 划分字母区间　<code>LeetCode 763</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/partition-labels/">https://leetcode.cn/problems/partition-labels/</a></p>
+<h3 id="题目-30">题目</h3>
+<p>字符串 <code>s</code> 由小写字母组成。把它「尽可能多地」切成若干连续段，使「同一字母只出现在同一段里」（即段与段之间字母不重叠）。返回每段的长度列表。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：s = "ababcbacadefegdhijhklij"
+输出：[9,7,8]
+</code></pre>
+<h3 id="解析-·-先记每个字母「最后出现位置」，再贪心切段">解析 · 先记每个字母「最后出现位置」，再贪心切段</h3>
+<p>第一遍建 <code>last[c]</code> = 该字母在 <code>s</code> 中最后的下标。第二遍遍历，维护当前段能延伸到的最远边界 <code>end</code>：每遇到字母 <code>c</code>，<code>end = max(end, last[c])</code>（当前段必须覆盖到 c 的最后一处）。当 <code>i</code> 走到 <code>end</code> 时，这段「封口」了（再后面的字母没在前半段出现过），记录长度、起点重置。</p>
+<blockquote>
+<p>❓ 为什么走到 <code>end</code> 才切？<br>
+<code>end</code> 是「当前段所有字母的最后出现位置」的最大值；只有 <code>i</code> 到达它，才能保证这个段里的字母后面不再出现，可以安全切断。</p>
+</blockquote>
+<blockquote>
+<p>📌 <code>last</code>：字母在字符串中最后出现的位置；<code>end</code>：当前片段边界；<code>start</code>：片段起点。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n)（两遍扫描）　空间 O(1)（字母表大小恒定）</p>
+<h3 id="代码-30">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def partition_labels(s: str) -> list[int]:
+    """
+    记录末位，贪心扩展段边界，到边界切段。
+    """
+    # 第一遍遍历：记录每个字母最后出现的位置
+    last = &#123;c: i for i, c in enumerate(s)&#125;
+    res = []
+    start = end = 0
+    for i, c in enumerate(s):
+        # 当前片段延伸到的位置
+        end = max(end, last[c])
+        if i == end:
+            res.append(end - start + 1)
+            start = i + 1
+    return res
+</code></pre>
+<hr>
+<h2 id="第-84-题-·-打家劫舍-LeetCode-198-🟡-中等">第 84 题 · 打家劫舍　<code>LeetCode 198</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/house-robber/">https://leetcode.cn/problems/house-robber/</a></p>
+<h3 id="题目-31">题目</h3>
+<p>沿街一排房子，每间有金额；不能「抢相邻两间」。求能抢到的最大总金额。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,2,3,1] -> 4（抢第1、3间 = 1+3）；[2,7,9,3,1] -> 12
+</code></pre>
+<h3 id="解析-·-DP（选-不选）">解析 · DP（选/不选）</h3>
+<p><code>dp[i]</code> = 抢到第 i 间为止的最大收益 = <code>max(不抢 i：dp[i-1], 抢 i：dp[i-2]+nums[i])</code>。滚动用两个变量 <code>prev</code>（dp[i-2]）、<code>cur</code>（dp[i-1]）。</p>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(1)</p>
+<h3 id="代码-31">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def rob(nums: list[int]) -> int:
+    """
+    滚动 DP：prev=dp[i-2], cur=dp[i-1]。
+    """
+    if not nums:
+        return 0
+    if len(nums) == 1:
+        return nums[0]
+    dp = [0] * len(nums)
+    # 考虑第0间房子
+    dp[0] = nums[0]
+    # 考虑到第1间及其以前的房子
+    dp[1] = max(nums[0], nums[1])
+
+    for i in range(2, len(nums)):
+        dp[i] = max(dp[i-1], dp[i-2]+nums[i])
+    return dp[-1]
+</code></pre>
+<hr>
+<h1>Day08 · 动态规划 / 双指针</h1>
+<h2 id="第-85-题-·-完全平方数-LeetCode-279-🟡-中等">第 85 题 · 完全平方数　<code>LeetCode 279</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/perfect-squares/">https://leetcode.cn/problems/perfect-squares/</a></p>
+<h3 id="题目-32">题目</h3>
+<p>给定正整数 n，求「最少几个完全平方数（1,4,9,…）之和等于 n」。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：n = 12 -> 3（4+4+4）；n = 13 -> 2（4+9）
+</code></pre>
+<h3 id="解析-·-完全背包-DP">解析 · 完全背包 DP</h3>
+<p><code>dp[i]</code> = 凑出 i 的最少平方数个数。对每个 <code>i</code>，枚举平方数 <code>k*k &lt;= i</code>：<code>dp[i] = min(dp[i], dp[i - k*k] + 1)</code>。初始化 <code>dp[0]=0</code>，其余 <code>inf</code>。</p>
+<blockquote>
+<p>❓ 为什么初始化为 <code>inf</code>、<code>dp[0]=0</code>？<br>
+<code>dp[0]=0</code> 表示「凑 0 需要 0 个」是递推基；<code>inf</code> 表示「尚不可达」，取 min 时自然被更小的真实值替代。</p>
+</blockquote>
+<blockquote>
+<p>📌 完全背包变体：背包容量 = n；物品 = 完全平方数 1、4、9、16…（每种可无限使用）；目标 = 用最少的物品恰好装满背包。<br>
+状态定义：<code>dp[i] = 凑出数字 i 所需的最少完全平方数个数</code>。<br>
+状态转移：对于每个数字 <code>i</code>，尝试所有不超过 <code>i</code> 的完全平方数 <code>k*k</code>：<code>dp[i] = min(dp[i], dp[i-k*k] + 1)</code>。已知如何用最少的平方数凑成 <code>i-k*k</code>，那么只需要加上 <code>k*k</code> 就可凑成 <code>i</code>。<br>
+初始化：<code>dp[0] = 0</code>；<code>dp[i] = ∞</code> 表示初始状态不可达，等待更新。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n·√n)　空间 O(n)</p>
+<h3 id="代码-32">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def num_squares(n: int) -> int:
+    """
+    完全背包：dp[i] = min(dp[i-k*k]+1)。
+    """
+    # 这里我们需要保存从0到n的数据，所以需要n+1个位置
+    dp = [float("inf")] * (n + 1)
+    dp[0] = 0
+    for i in range(1, n + 1):
+        k = 1
+        while k * k <= i:
+            dp[i] = min(dp[i], dp[i - k * k] + 1)
+            k += 1
+    return dp[n]
+</code></pre>
+<hr>
+<h2 id="第-86-题-·-零钱兑换-LeetCode-322-🟡-中等">第 86 题 · 零钱兑换　<code>LeetCode 322</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/coin-change/">https://leetcode.cn/problems/coin-change/</a></p>
+<h3 id="题目-33">题目</h3>
+<p>给定不同面额的硬币 <code>coins</code> 和总金额 <code>amount</code>，求「凑成 amount 的最少硬币数」；无法凑成返回 -1。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：coins = [1,2,5], amount = 11 -> 3（5+5+1 或 5+2+2+1... 最少 3）
+</code></pre>
+<h3 id="解析-·-完全背包-DP（最小个数）">解析 · 完全背包 DP（最小个数）</h3>
+<p><code>dp[i]</code> = 凑出金额 i 的最少硬币数。<code>dp[0]=0</code>，其余 <code>inf</code>。对每金额 <code>i</code> 枚举硬币 <code>c&lt;=i</code>：<code>dp[i] = min(dp[i], dp[i-c] + 1)</code>。最后 <code>dp[amount]</code> 仍为 <code>inf</code> 则不可达返回 -1。</p>
+<p><strong>复杂度</strong>：时间 O(amount × len(coins))　空间 O(amount)</p>
+<h3 id="代码-33">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def coin_change(coins: list[int], amount: int) -> int:
+    """
+    完全背包求最少硬币；不可达返回 -1。
+    """
+    dp = [float("inf")] * (amount + 1)
+    dp[0] = 0
+    for i in range(1, amount + 1):
+        for c in coins:
+            if c <= i:
+                dp[i] = min(dp[i], dp[i - c] + 1)
+    return dp[amount] if dp[amount] != float("inf") else -1
+</code></pre>
+<hr>
+<h2 id="第-87-题-·-单词拆分-LeetCode-139-🟡-中等">第 87 题 · 单词拆分　<code>LeetCode 139</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/word-break/">https://leetcode.cn/problems/word-break/</a></p>
+<h3 id="题目-34">题目</h3>
+<p>给定字符串 <code>s</code> 和单词字典 <code>wordDict</code>，判断 <code>s</code> 能否被「拆成若干字典中的单词」拼接而成（可重复使用）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：s = "leetcode", wordDict = ["leet","code"] -> true
+输入：s = "leetcode", wordDict = ["le","et","co"] -> false
+</code></pre>
+<h3 id="解析-·-DP（布尔）">解析 · DP（布尔）</h3>
+<p><code>dp[i]</code> 表示「s 的前 i 个字符（<code>s[:i]</code>）能否被拼出」。<code>dp[0]=True</code>（空串可拼）。对 <code>i</code> 从 1 到 n，枚举分割点 <code>j&lt;i</code>：若 <code>dp[j]</code> 且 <code>s[j:i]</code> 在字典中，则 <code>dp[i]=True</code>（<code>break</code> 优化）。</p>
+<blockquote>
+<p>📌 状态定义：<code>dp[i]</code> 表示 <code>s[:i]</code> 能否被拼出。<br>
+状态转移：对于位置 <code>i</code>，尝试所有可能的分割点 <code>j</code>（<code>0&lt;=j&lt;i</code>），<code>dp[i] = True</code> 当且仅当存在 <code>j</code>，使得：① <code>dp[j] = True</code>（前 j 个字符可以被拼出）② <code>s[j:i]</code> 在字典中（第 j 到 i 个字符是字典中的单词）。<br>
+初始状态：<code>dp[0] = True</code>，空字符串可以被拼出（不需要任何单词）。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n² · L)（L 为单词平均长）　空间 O(n)</p>
+<h3 id="代码-34">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def word_break(s: str, word_dict: list[str]) -> bool:
+    """
+    dp[i] = s[:i] 能否拼出；枚举末段 s[j:i]。
+    """
+    # set查找比list查找快很多，因为哈希比遍历查找快
+    words = set(word_dict)
+    dp = [False] * (len(s) + 1)
+    dp[0] = True
+    for i in range(1, len(s) + 1):
+        for j in range(i):
+            if dp[j] and s[j:i] in words:
+                dp[i] = True
+                break
+    return dp[len(s)]
+</code></pre>
+<hr>
+<h2 id="第-88-题-·-最长递增子序列-LeetCode-300-🟡-中等">第 88 题 · 最长递增子序列　<code>LeetCode 300</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/longest-increasing-subsequence/">https://leetcode.cn/problems/longest-increasing-subsequence/</a></p>
+<h3 id="题目-35">题目</h3>
+<p>给定整数数组，求「最长严格递增子序列（LIS）」的长度（子序列不要求连续）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [10,9,2,5,3,7,101,18] -> 4（[2,3,7,101] 或 [2,5,7,101]）
+</code></pre>
+<h3 id="解析-·-DP（O-n²-版）">解析 · DP（O(n²) 版）</h3>
+<p><code>dp[i]</code> = 以 <code>nums[i]</code> 结尾的 LIS 长度。对每个 <code>i</code>，看所有 <code>j&lt;i</code>：若 <code>nums[j] &lt; nums[i]</code> 则可接上，<code>dp[i]=max(dp[i], dp[j]+1)</code>。答案是 <code>dp</code> 数组的最大值（不一定是 <code>dp[n-1]</code>）。</p>
+<blockquote>
+<p>❓ 为什么答案是 <code>max(dp)</code> 不是 <code>dp[-1]</code>？<br>
+最长递增子序列未必以最后一个元素结尾；必须扫一遍 <code>dp</code> 取全局最大。</p>
+</blockquote>
+<blockquote>
+<p>📌 状态定义：<code>dp[i]</code> = 以 <code>nums[i]</code> 结尾的最长严格递增子序列的长度。<br>
+状态转移：定义 j∈(0, i-1)，若 <code>nums[j] &lt; nums[i]</code>，则 <code>dp[i] = max(dp[i], dp[j] + 1)</code>。<br>
+初始值：<code>dp[i] = 1</code>。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(n²)　空间 O(n)（最优 O(n log n) 耐心排序版面试可加分）</p>
+<h3 id="代码-35">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def length_of_lis(nums: list[int]) -> int:
+    """
+    dp[i] = 以 i 结尾的 LIS；答案取全局最大。
+    """
+    if not nums:
+        return 0
+    dp = [1] * len(nums)
+    for i in range(len(nums)):
+        for j in range(i):
+            if nums[j] < nums[i]:
+                dp[i] = max(dp[i], dp[j] + 1)
+    return max(dp)
+</code></pre>
+<hr>
+<h2 id="第-89-题-·-乘积最大子数组-LeetCode-152-🟡-中等">第 89 题 · 乘积最大子数组　<code>LeetCode 152</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-product-subarray/">https://leetcode.cn/problems/maximum-product-subarray/</a></p>
+<h3 id="题目-36">题目</h3>
+<p>给定整数数组，求「连续子数组的最大乘积」。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [2,3,-2,4] -> 6（[2,3]）；[-2,0,-1] -> 0
+</code></pre>
+<h3 id="解析-·-同时维护「最大积」和「最小积」">解析 · 同时维护「最大积」和「最小积」</h3>
+<p>乘负数会让「最大变最小、最小变最大」，所以必须同时记录到 <code>i</code> 的「最大积 <code>mx</code>」和「最小积 <code>mn</code>」。对当前 <code>x</code>：</p>
+<ul>
+<li>若 <code>x&lt;0</code>，交换 <code>mx</code>、<code>mn</code>（因为负会让大小反转）</li>
+<li>更新 <code>mx = max(x, mx*x)</code>、<code>mn = min(x, mn*x)</code>（要么接前面、要么从 x 自己重开）</li>
+</ul>
+<p>全局 <code>ans = max(ans, mx)</code>。</p>
+<p><strong>复杂度</strong>：时间 O(n)　空间 O(1)</p>
+<h3 id="代码-36">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def max_product(nums: list[int]) -> int:
+    """
+    同时维护最大积、最小积，负数时交换。
+    """
+    
+    ans = mx = mn = nums[0]
+    for x in nums[1:]:
+        if x < 0:
+            mx, mn = mn, mx
+        mx = max(x, mx * x)
+        mn = min(x, mn * x)
+        ans = max(ans, mx)
+    return ans
+
+    # 不用dp的写法
+    # n = len(nums)
+    # mx = [0] * n
+    # mn = [0] * n
+    # mx[0] = mn[0] = nums[0]
+    # for i in range(1,n):
+    #     mx[i] = max(nums[i], nums[i]*mx[i-1], nums[i]*mn[i-1])
+    #     mn[i] = min(nums[i], nums[i]*mx[i-1], nums[i]*mn[i-1])
+    # return max(mx)
+</code></pre>
+<hr>
+<h2 id="第-90-题-·-分割等和子集-LeetCode-416-🟡-中等">第 90 题 · 分割等和子集　<code>LeetCode 416</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/partition-equal-subset-sum/">https://leetcode.cn/problems/partition-equal-subset-sum/</a></p>
+<h3 id="题目-37">题目</h3>
+<p>给定正整数数组，判断是否「能把它分成和相等的两部分」（即存在子集和 = 总和/2）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,5,11,5] -> true（总 22，11+5 与 1+5+5 各 11）
+输入：[1,2,3,5] -> false（总和 11 奇数）
+</code></pre>
+<h3 id="解析-·-0-1-背包（布尔）">解析 · 0/1 背包（布尔）</h3>
+<p>若总和 <code>s</code> 为奇数，必不可能（无法平分）。否则目标 <code>target = s/2</code>，问题转化为「能否选若干数凑出 target」。<code>dp[j]</code> 表示「能否凑出和 j」，倒序更新（0/1 每个数只用一次）：<code>dp[j] = dp[j] or dp[j - x]</code>。</p>
+<blockquote>
+<p>❓ 为什么倒序遍历 <code>j</code>？<br>
+0/1 背包每个数只能选一次；若正序遍历会重复使用同一数字（变成完全背包）；倒序保证更新 <code>dp[j]</code> 用的是「没放过 x 的旧状态」。</p>
+</blockquote>
+<blockquote>
+<p>📌 状态定义：<code>dp[j]</code> = 能够凑出和为 j。状态转移：<code>dp[j] = dp[j] or dp[j - x]</code>。含义：<code>dp[j]</code> 表示不选 x 时就能拼出 j；<code>dp[j - x]</code> 表示选 x 时，之前能凑成 <code>j-x</code>，现在加上 x 就是 j。初始值：<code>dp[0] = True</code>，其余 <code>False</code>。</p>
+<p>📎 0/1 背包：有一个容量为 C 的背包和 n 个物品，第 i 个物品重 <code>w[i]</code>、价值 <code>v[i]</code>，每个物品最多选一次，求能装下的最大总价值。标准二维 DP 是 <code>dp[i][j] = 前 i 个物品能否凑出容量 j</code>，<code>dp[i][j] = max(dp[i-1][j], dp[i-1][j-w[i]]+v[i])</code>。因为 <code>dp[i][j]</code> 只依赖 <code>dp[i-1]</code> 上一行，用一个一维数组滚动就可以了。</p>
+</blockquote>
+<p><strong>流程示意</strong>（[1,5,11,5], s=22, target=11）</p>
+<pre class=" language-language-text"><code class="language-language-text">dp[0]=True
+x=1:  dp[1]=T
+x=5:  dp[6]=T, dp[5]=T
+x=11: dp[11]=T（直接 11 本身） -> 已可凑出 target=11
+返回 True ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(n × target)　空间 O(target)</p>
+<h3 id="代码-37">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def can_partition(nums: list[int]) -> bool:
+    s = sum(nums)
+    if s % 2:
+        return False
+    target = s // 2
+    dp = [False] * (target + 1)
+    dp[0] = True
+    for x in nums:
+        for j in range(target, x - 1, -1):
+            dp[j] = dp[j] or dp[j - x]
+    return dp[target]
+</code></pre>
+<hr>
+<h2 id="第-91-题-·-不同路径-LeetCode-62-🟡-中等">第 91 题 · 不同路径　<code>LeetCode 62</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/unique-paths/">https://leetcode.cn/problems/unique-paths/</a></p>
+<h3 id="题目-38">题目</h3>
+<p>一个 m 行 n 列的网格，机器人从左上角 <code>(0,0)</code> 出发，每次只能向右或向下走一格，求到达右下角 <code>(m-1, n-1)</code> 一共有多少条不同的路径。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：m = 3, n = 7
+输出：28
+解释：3 行 7 列网格，从左上到右下共有 28 条只向右/向下的路径。
+</code></pre>
+<h3 id="解析-·-二维-DP（路径数-左边来的-上边来的）">解析 · 二维 DP（路径数 = 左边来的 + 上边来的）</h3>
+<p>对于格子 <code>(i, j)</code>，要到达它，只能从「上方 <code>(i-1, j)</code>」或「左方 <code>(i, j-1)</code>」走过来，所以到达 <code>(i, j)</code> 的路径数 = 到达上方的路径数 + 到达左方的路径数。</p>
+<ul>
+<li>状态：<code>dp[i][j] = 到达 (i, j) 的路径数</code></li>
+<li>转移：<code>dp[i][j] = dp[i-1][j] + dp[i][j-1]</code></li>
+<li>边界：最上一行（只能一直往右）和最左一列（只能一直往下），都只有 1 条路，初始化为 1</li>
+</ul>
+<blockquote>
+<p>📌 本题也可把空间压缩到 O(n)（只用上一行滚动），但二维写法最直观好记。</p>
+</blockquote>
+<p><strong>复杂度</strong>：时间 O(m<em>n)（每个格子算一次）　空间 O(m</em>n)（dp 表；可滚动优化到 O(n)）</p>
+<h3 id="代码-38">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def unique_paths(m: int, n: int) -> int:
+    """
+    二维 DP：dp[i][j] = 从上方 + 左方来的路径数；首行首列均为 1。
+    """
+    dp = [[1] * n for _ in range(m)]
+    for i in range(1, m):
+        for j in range(1, n):
+            dp[i][j] = dp[i-1][j] + dp[i][j-1]
+    return dp[m-1][n-1]
+</code></pre>
+<hr>
+<h2 id="第-92-题-·-最小路径和-LeetCode-64-🟡-中等">第 92 题 · 最小路径和　<code>LeetCode 64</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/minimum-path-sum/">https://leetcode.cn/problems/minimum-path-sum/</a></p>
+<h3 id="题目-39">题目</h3>
+<p>给定一个 m x n 的网格 <code>grid</code>，每个格子有一个非负整数代表「经过代价」。机器人从左上角出发，每次只能向右或向下走一格，求到达右下角的「最小路径和」。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：grid = [[1,3,1],[1,5,1],[4,2,1]]
+输出：7
+解释：路径 1→3→1→1→1（下左下右）或 1→1→4→2→1，最小和都是 7。
+</code></pre>
+<h3 id="解析-·-二维-DP（最小代价-当前格-min-上方-左方-）">解析 · 二维 DP（最小代价 = 当前格 + min(上方, 左方)）</h3>
+<p>与「不同路径」同构，只是把「计数」换成「求最小代价」：</p>
+<ul>
+<li>状态：<code>dp[i][j] = 到达 (i, j) 的最小路径和</code></li>
+<li>转移：<code>dp[i][j] = grid[i][j] + min(dp[i-1][j], dp[i][j-1])</code></li>
+<li>边界要单独处理：最上行只能从「左边」累加过来，<code>dp[0][j] = dp[0][j-1] + grid[0][j]</code>；最左列只能从「上方」累加过来，<code>dp[i][0] = dp[i-1][0] + grid[i][0]</code></li>
+</ul>
+<p><strong>复杂度</strong>：时间 O(m<em>n)　空间 O(m</em>n)（可压缩到 O(n) 只保留一行）</p>
+<h3 id="代码-39">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def min_path_sum(grid: list[list[int]]) -> int:
+    """
+    二维 DP：dp[i][j] = 当前格代价 + min(上方, 左方)；首行首列单独累加初始化。
+    """
+    
+    m, n = len(grid), len(grid[0])
+    dp = [[0]*n for _ in range(m)]
+    dp[0][0] = grid[0][0]
+    for j in range(1, n):
+        dp[0][j] = dp[0][j-1] + grid[0][j]
+    for i in range(1, m):
+        dp[i][0] = dp[i-1][0] + grid[i][0]
+    for i in range(1, m):
+        for j in range(1, n):
+            dp[i][j] = grid[i][j] + min(dp[i-1][j], dp[i][j-1])
+    return dp[m-1][n-1]
+</code></pre>
+<hr>
+<h2 id="第-93-题-·-最长回文子串-LeetCode-5-🟡-中等">第 93 题 · 最长回文子串　<code>LeetCode 5</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/longest-palindromic-substring/">https://leetcode.cn/problems/longest-palindromic-substring/</a></p>
+<h3 id="题目-40">题目</h3>
+<p>给定一个字符串 <code>s</code>，找出其中「最长」的回文子串（正着读和反着读一样）。返回这个子串本身即可（若存在多个同样长的，返回任意一个）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：s = "babad"
+输出："bab" 或 "aba"（长度都是 3，都对）
+输入：s = "cbbd"
+输出："bb"
+</code></pre>
+<h3 id="解析-·-中心扩展法（枚举每个回文中心，向两边扩）">解析 · 中心扩展法（枚举每个回文中心，向两边扩）</h3>
+<p>回文串有「奇数长」和「偶数长」两种：</p>
+<ul>
+<li>奇数长：中心是 1 个字符，如 <code>&quot;aba&quot;</code>，中心 <code>'b'</code></li>
+<li>偶数长：中心是 2 个字符，如 <code>&quot;abba&quot;</code>，中心 <code>'bb'</code></li>
+</ul>
+<p>做法：遍历每个位置 <code>i</code>，分别以 <code>(i, i)</code> 和 <code>(i, i+1)</code> 为中心向两边扩展，只要左右相等就继续扩，记录遇到的最长回文。</p>
+<p><strong>复杂度</strong>：时间 O(n²)（n 个中心，每个最多扩 n 次）　空间 O(1)（只记录起止下标）</p>
+<h3 id="代码-40">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def longest_palindrome(s: str) -> str:
+    """
+    中心扩展：枚举每个位置作奇/偶回文中心，向两边扩，记录最长。
+    """
+    def expand(l, r):
+        while l >= 0 and r < len(s) and s[l] == s[r]:
+            l -= 1
+            r += 1
+        # 这里取l+1是因为循环结束时l和r已经越界
+        # 切片操作对越界是安全的，越界时返回''
+        return s[l+1:r]
+
+    best = ""
+    for i in range(len(s)):
+        for cand in (expand(i, i), expand(i, i+1)):
+            if len(cand) > len(best):
+                best = cand
+    return best
+</code></pre>
+<hr>
+<h2 id="第-94-题-·-最长公共子序列-LeetCode-1143-🟡-中等">第 94 题 · 最长公共子序列　<code>LeetCode 1143</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/longest-common-subsequence/">https://leetcode.cn/problems/longest-common-subsequence/</a></p>
+<h3 id="题目-41">题目</h3>
+<p>给定两个字符串 <code>text1</code> 和 <code>text2</code>，返回它们的「最长公共子序列」的长度。子序列：可以不连续，但相对顺序必须保持一致（区别于子串）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：text1 = "abcde", text2 = "ace"
+输出：3
+解释：公共子序列 "ace"（不连续，但顺序一致），长度为 3。
+</code></pre>
+<h3 id="解析-·-二维-DP（经典-LCS）">解析 · 二维 DP（经典 LCS）</h3>
+<ul>
+<li>状态：<code>dp[i][j] = text1 前 i 个字符 与 text2 前 j 个字符 的 LCS 长度</code></li>
+<li>转移：
+<ul>
+<li>若 <code>text1[i-1] == text2[j-1]</code>（当前字符相等）：这两个字符都能用上，<code>dp[i][j] = dp[i-1][j-1] + 1</code></li>
+<li>否则：不要这一个，取「丢掉 text1 末位」或「丢掉 text2 末位」的较大者，<code>dp[i][j] = max(dp[i-1][j], dp[i][j-1])</code></li>
+</ul>
+</li>
+<li>边界：<code>dp</code> 开 <code>(m+1)*(n+1)</code>，首行首列全 0（空串与任何串的 LCS 为 0）</li>
+</ul>
+<blockquote>
+<p>📌 为什么 <code>i/j</code> 从 1 开始、比较用 <code>i-1/j-1</code>？因为 <code>dp</code> 下标比字符串下标「多 1 格」做哨兵，避免判断越界。</p>
+</blockquote>
+<p><strong>流程示意</strong>（text1=“abcde”, text2=“ace”，dp 表 6x4）</p>
+<pre class=" language-language-text"><code class="language-language-text">         ""  a  c  e
+     ""   0  0  0  0
+     a    0  1  1  1
+     b    0  1  1  1
+     c    0  1  2  2
+     d    0  1  2  2
+     e    0  1  2  3
+读表：dp[5][3] = 3（e 行 e 列），即 LCS 长度 3 ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(m<em>n)　空间 O(m</em>n)（可压缩到 O(min(m,n)) 只留一行）</p>
+<h3 id="代码-41">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def longest_common_subsequence(t1: str, t2: str) -> int:
+    """
+    经典 LCS：dp[i][j] = 相等则 +1，否则取 max(上方, 左方)；dp 开 (m+1)*(n+1)。
+    """
+    m, n = len(t1), len(t2)
+    dp = [[0]*(n+1) for _ in range(m+1)]
+    for i in range(1, m+1):
+        for j in range(1, n+1):
+            if t1[i-1] == t2[j-1]:
+                dp[i][j] = dp[i-1][j-1] + 1
+            else:
+                dp[i][j] = max(dp[i-1][j], dp[i][j-1])
+    return dp[m][n]
+</code></pre>
+<hr>
+<h2 id="第-98-题-·-颜色分类-LeetCode-75-🟡-中等">第 98 题 · 颜色分类　<code>LeetCode 75</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/sort-colors/">https://leetcode.cn/problems/sort-colors/</a></p>
+<h3 id="题目-42">题目</h3>
+<p>给定一个只包含 0、1、2 的数组 <code>nums</code>，原地（in-place）把它们按 0、1、2 的顺序排好。要求只扫描一遍、不用额外数组（荷兰国旗问题 Dutch National Flag）。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [2,0,2,1,1,0]
+输出：[0,0,1,1,2,2]
+</code></pre>
+<h3 id="解析-·-三指针（荷兰国旗）">解析 · 三指针（荷兰国旗）</h3>
+<p>三个指针把数组分成四段：</p>
+<pre class=" language-language-text"><code class="language-language-text">[0, p0) 全是 0  |  [p0, cur) 全是 1  |  [cur, p2] 未处理  |  (p2, end] 全是 2
+</code></pre>
+<p><code>cur</code> 从左往右扫描未处理区：</p>
+<ul>
+<li>遇到 0：与 <code>p0</code> 交换，<code>p0++</code>、<code>cur++</code>（换来的一定不是 2，可放心前进）</li>
+<li>遇到 1：<code>cur++</code>（它本来就该在 1 区）</li>
+<li>遇到 2：与 <code>p2</code> 交换，<code>p2--</code>，但 <code>cur</code> 不动（从右边换来的可能是 0 或 2，要再判一次）</li>
+</ul>
+<p>终止：<code>cur</code> 越过 <code>p2</code>，未处理区清空。</p>
+<p><strong>流程示意</strong>（nums = [2,0,2,1,1,0]，p0=0,cur=0,p2=5）</p>
+<pre class=" language-language-text"><code class="language-language-text">cur=0 数是2 -> 与 p2=5 换: [0,0,2,1,1,2] p2=4 cur 不动
+cur=0 数是0 -> 与 p0=0 换: [0,0,2,1,1,2] p0=1 cur=1
+cur=1 数是0 -> 与 p0=1 换: [0,0,2,1,1,2] p0=2 cur=2
+cur=2 数是2 -> 与 p2=4 换: [0,0,1,1,2,2] p2=3 cur 不动
+cur=2 数是1 -> cur=3
+cur=3 数是1 -> cur=4 ; 此时 cur=4 > p2=3 结束
+结果 [0,0,1,1,2,2] ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(n)（cur 最多走 n 步，每次交换 O(1)）　空间 O(1)（原地）</p>
+<h3 id="代码-42">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def sort_colors(nums: list[int]) -> None:
+    """
+    荷兰国旗三指针：0 与 p0 换、2 与 p2 换（换后 cur 不动）、1 直接过。
+    """
+    p0 = cur = 0
+    p2 = len(nums) - 1
+    while cur <= p2:
+        if nums[cur] == 0:
+            nums[p0], nums[cur] = nums[cur], nums[p0]
+            p0 += 1
+            cur += 1
+        elif nums[cur] == 2:
+            nums[cur], nums[p2] = nums[p2], nums[cur]
+            p2 -= 1
+        else:
+            cur += 1
+</code></pre>
+<hr>
+<h2 id="第-99-题-·-下一个排列-LeetCode-31-🟡-中等">第 99 题 · 下一个排列　<code>LeetCode 31</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/next-permutation/">https://leetcode.cn/problems/next-permutation/</a></p>
+<h3 id="题目-43">题目</h3>
+<p>给定整数数组 <code>nums</code>（可含重复），将其「原地」重排为字典序中的「下一个更大排列」。如果当前已是最大排列（完全降序），则重排为最小的升序排列。要求原地、O(1) 额外空间。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,2,3]   输出：[1,3,2]
+输入：nums = [3,2,1]   输出：[1,2,3]（已是最大，回到最小）
+</code></pre>
+<h3 id="解析-·-从右往左找「第一个可变大」的位置，再交换、反转">解析 · 从右往左找「第一个可变大」的位置，再交换、反转</h3>
+<p>字典序原理：要让排列「变大但尽量小」，应该：</p>
+<ol>
+<li>从右往左找第一个「下降」位 <code>i</code>，即 <code>nums[i] &lt; nums[i+1]</code>（<code>i</code> 右侧必然是降序，已经最大，动不了）</li>
+<li>在 <code>i</code> 右侧找「比 <code>nums[i]</code> 大的最小数」<code>j</code>，交换 <code>nums[i]</code> 与 <code>nums[j]</code>（换完右边仍是降序，保证这次变动是「刚好大一点点」）</li>
+<li>把 <code>i</code> 右侧整段反转成升序（变成最小后缀）</li>
+</ol>
+<p>若步骤 1 找不到下降位（整体降序），说明已是最大，直接整体反转成最小。</p>
+<p><strong>流程示意</strong>（nums = [1,2,3]）</p>
+<pre class=" language-language-text"><code class="language-language-text">从右找下降：i=1 (2<3) 找到
+右侧比 2 大的最小数：j=2 (3)
+交换 i,j -> [1,3,2]
+反转 i+1..末尾（只有 [2]，不变）
+结果 [1,3,2] ✅
+
+边界（nums=[3,2,1]）：找不到下降位 -> 直接反转 -> [1,2,3] ✅
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(n)（最多扫两遍 + 一次反转）　空间 O(1)（原地）</p>
+<h3 id="代码-43">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def next_permutation(nums: list[int]) -> None:
+    """
+    下一个排列：找右起首个下降位 i，交换右侧比它大的最小数，再反转 i 右侧。
+    """
+    n = len(nums)
+    i = n - 2
+    # 找下降位
+    while i >= 0 and nums[i] >= nums[i+1]:
+        i -= 1
+    # 当i = -1时说明整个数组都是降序的
+    # 跳过交换步骤
+    if i >= 0:
+        # 从最右侧开始找 因为右侧都是降序的，所以不用再进行判断
+        j = n - 1
+        while nums[j] <= nums[i]:
+            j -= 1
+        # 交换
+        nums[i], nums[j] = nums[j], nums[i]
+    # [::-1]表示反转切片
+    nums[i+1:] = nums[i+1:][::-1]
+</code></pre>
+<hr>
+<h2 id="第-100-题-·-寻找重复数-LeetCode-287-🟡-中等">第 100 题 · 寻找重复数　<code>LeetCode 287</code>　🟡 中等</h2>
+<p>🔗 <a target="_blank" rel="noopener" href="https://leetcode.cn/problems/find-the-duplicate-number/">https://leetcode.cn/problems/find-the-duplicate-number/</a></p>
+<h3 id="题目-44">题目</h3>
+<p>给定一个包含 <code>n+1</code> 个整数的数组 <code>nums</code>，数字都在 <code>[1, n]</code> 范围内（含两端）。已知其中「恰好有一个数字重复」（可能重复多次），找出这个重复的数。要求：不能修改原数组、只能用 O(1) 额外空间、时间小于 O(n²)。</p>
+<p><strong>示例</strong></p>
+<pre class=" language-language-text"><code class="language-language-text">输入：nums = [1,3,4,2,2]
+输出：2
+</code></pre>
+<h3 id="解析-·-把「值」当「下一个下标」，用-Floyd-快慢指针找环入口">解析 · 把「值」当「下一个下标」，用 Floyd 快慢指针找环入口</h3>
+<p>把数组看成一个「链表/图」：从下标 0 出发，下标 <code>i</code> 的下一个节点是 <code>nums[i]</code>。因为值在 <code>[1,n]</code>、数组长 <code>n+1</code>，必有某个值出现两次 → 必有至少两个下标指向同一个数 → 图中形成「环」，那个重复的数就是环的入口。</p>
+<p>这与 Day05 第 142 题（环形链表 II）完全同构：</p>
+<ol>
+<li>快慢指针：<code>slow</code> 走 1 步、<code>fast</code> 走 2 步，直到相遇（相遇必在环内）</li>
+<li>另起指针 <code>p</code> 从 0 出发，<code>slow</code> 留在相遇点，两者同速前进，再次相遇点就是「环入口」= 重复数</li>
+</ol>
+<blockquote>
+<p>⚠️ 注意：这里移动是 <code>slow = nums[slow]</code>（跳到值对应的下标），不是链表节点。</p>
+</blockquote>
+<p><strong>流程示意</strong>（nums = [1,3,4,2,2]）</p>
+<pre class=" language-language-text"><code class="language-language-text">下标序列：0 ->1->3->2->4->2->4...（2 重复，环入口是 2）
+slow: 0,1,3,2,4,2
+fast: 0,3,2,4,2,4
+相遇于 2 或 4（环内）。p 从 0 出发同速：
+  p: 0,1,3,2 ; slow: 2,4,2,4 ... 实际 p 与 slow 在起点侧相遇于下标 2
+返回 2 ✅（即环入口 = 重复数）
+</code></pre>
+<p><strong>复杂度</strong>：时间 O(n)（快慢指针各走 O(n)）　空间 O(1)（只用几个指针）</p>
+<h3 id="代码-44">代码</h3>
+<pre class=" language-language-python"><code class="language-language-python">def find_duplicate(nums: list[int]) -> int:
+    """
+    Floyd 环：值当下标形成有环图，快慢指针相遇后另起指针同速找环入口(重复数)。
+    """
+    slow = fast = 0
+    while True:
+        slow = nums[slow]
+        fast = nums[nums[fast]]
+        if slow == fast:
+            break
+    p = 0
+    while p != slow:
+        p = nums[p]
+        slow = nums[slow]
+    return p
+</code></pre>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="http://zyydgrbk.top">邹阳</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="http://zyydgrbk.top/2026/10/10/hot100-xia-pian-44-ti/">http://zyydgrbk.top/2026/10/10/hot100-xia-pian-44-ti/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="http://zyydgrbk.top" target="_blank">茯茶养生人的博客</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E7%AE%97%E6%B3%95/">算法</a><a class="post-meta__tags" href="/tags/LeetCode/">LeetCode</a><a class="post-meta__tags" href="/tags/Hot100/">Hot100</a></div><div class="post_share"><div class="social-share" data-image="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><div class="next-post pull-full"><a href="/2026/10/10/hot100-shang-pian-44-ti/" title="LeetCode 热题 HOT 100 · 上篇（共 44 题）"><div class="cover" style="background: var(--default-bg-color)"></div><div class="pagination-info"><div class="label">下一篇</div><div class="next_info">LeetCode 热题 HOT 100 · 上篇（共 44 题）</div></div></a></div></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/2026/10/10/hot100-shang-pian-44-ti/" title="LeetCode 热题 HOT 100 · 上篇（共 44 题）"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-10</div><div class="title">LeetCode 热题 HOT 100 · 上篇（共 44 题）</div></div></a></div><div><a href="/2023/04/26/shua-ti-zhang-wo-de-ji-neng/" title="刷题掌握的技能"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2023-04-26</div><div class="title">刷题掌握的技能</div></div></a></div><div><a href="/2023/10/09/ji-chu-suan-fa-ti-de-gui-na-zong-jie/" title="基础算法题的归纳总结"><img class="cover" src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/Snipaste_2023-10-07_15-19-46.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2023-10-09</div><div class="title">基础算法题的归纳总结</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/nobackground.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info__name">邹阳</div><div class="author-info__description">记录 AI 实践、前端积累、项目复盘与个人思考。</div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">104</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">172</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">7</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/YangZouy"><i class="fab fa-github"></i><span>我的 GitHub</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/YangZouy" target="_blank" title="GitHub"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="mailto:18943375207@163.com" target="_blank" title="邮箱"><i class="fas fa-envelope" style="color: #000000;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">这里记录 AI 实践、前端积累、项目复盘与个人思考。</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">LeetCode 热题 HOT 100 · 下篇（共 44 题）</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%AC%E7%AF%87%E6%A6%82%E8%A7%88"><span class="toc-number">1.1.</span> <span class="toc-text">本篇概览</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE%E7%B4%A2%E5%BC%95"><span class="toc-number">1.2.</span> <span class="toc-text">题目索引</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">2.</span> <span class="toc-text">Day05 · 链表 &#x2F; 二叉树 &#x2F; LRU（续）</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-44-%E9%A2%98-%C2%B7-%E9%AA%8C%E8%AF%81%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91-LeetCode-98-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">2.1.</span> <span class="toc-text">第 44 题 · 验证二叉搜索树　LeetCode 98　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE"><span class="toc-number">2.1.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%B8%8B%E4%BC%A0%E3%80%8C%E5%80%BC%E5%8C%BA%E9%97%B4%E3%80%8D-low-high"><span class="toc-number">2.1.2.</span> <span class="toc-text">解析 · 下传「值区间」(low, high)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81"><span class="toc-number">2.1.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-45-%E9%A2%98-%C2%B7-BST-%E4%B8%AD%E7%AC%AC-K-%E5%B0%8F%E7%9A%84%E5%85%83%E7%B4%A0-LeetCode-230-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">2.2.</span> <span class="toc-text">第 45 题 · BST 中第 K 小的元素　LeetCode 230　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-2"><span class="toc-number">2.2.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%B8%AD%E5%BA%8F%E9%81%8D%E5%8E%86%E6%95%B0%E5%88%B0%E7%AC%AC-k-%E4%B8%AA"><span class="toc-number">2.2.2.</span> <span class="toc-text">解析 · 中序遍历数到第 k 个</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-2"><span class="toc-number">2.2.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-46-%E9%A2%98-%C2%B7-%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%8F%B3%E8%A7%86%E5%9B%BE-LeetCode-199-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">2.3.</span> <span class="toc-text">第 46 题 · 二叉树的右视图　LeetCode 199　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-3"><span class="toc-number">2.3.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%B1%82%E5%BA%8F%E9%81%8D%E5%8E%86%E5%8F%96%E6%AF%8F%E5%B1%82%E6%9C%80%E5%90%8E%E4%B8%80%E4%B8%AA"><span class="toc-number">2.3.2.</span> <span class="toc-text">解析 · 层序遍历取每层最后一个</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-3"><span class="toc-number">2.3.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-47-%E9%A2%98-%C2%B7-%E4%BA%8C%E5%8F%89%E6%A0%91%E5%B1%95%E5%BC%80%E4%B8%BA%E9%93%BE%E8%A1%A8-LeetCode-114-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">2.4.</span> <span class="toc-text">第 47 题 · 二叉树展开为链表　LeetCode 114　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-4"><span class="toc-number">2.4.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%89%BE%E5%B7%A6%E5%AD%90%E6%A0%91%E6%9C%80%E5%8F%B3%E8%8A%82%E7%82%B9%EF%BC%8C%E6%8A%8A%E5%8F%B3%E5%AD%90%E6%A0%91%E6%8E%A5%E5%AE%83%E5%90%8E%E9%9D%A2"><span class="toc-number">2.4.2.</span> <span class="toc-text">解析 · 找左子树最右节点，把右子树接它后面</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-4"><span class="toc-number">2.4.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-48-%E9%A2%98-%C2%B7-%E5%89%8D%E5%BA%8F%E4%B8%8E%E4%B8%AD%E5%BA%8F%E6%9E%84%E9%80%A0%E4%BA%8C%E5%8F%89%E6%A0%91-LeetCode-105-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">2.5.</span> <span class="toc-text">第 48 题 · 前序与中序构造二叉树　LeetCode 105　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-5"><span class="toc-number">2.5.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%88%86%E6%B2%BB-%E5%93%88%E5%B8%8C%E5%AE%9A%E4%BD%8D%E6%A0%B9"><span class="toc-number">2.5.2.</span> <span class="toc-text">解析 · 分治 + 哈希定位根</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-5"><span class="toc-number">2.5.3.</span> <span class="toc-text">代码</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">3.</span> <span class="toc-text">Day06 · 树 &#x2F; 图 &#x2F; 回溯</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-49-%E9%A2%98-%C2%B7-%E8%B7%AF%E5%BE%84%E6%80%BB%E5%92%8C-III-LeetCode-437-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.1.</span> <span class="toc-text">第 49 题 · 路径总和 III　LeetCode 437　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-6"><span class="toc-number">3.1.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%A0%91%E4%B8%8A%E5%89%8D%E7%BC%80%E5%92%8C-%E5%9B%9E%E6%BA%AF"><span class="toc-number">3.1.2.</span> <span class="toc-text">解析 · 树上前缀和 + 回溯</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-6"><span class="toc-number">3.1.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-50-%E9%A2%98-%C2%B7-%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%9C%80%E8%BF%91%E5%85%AC%E5%85%B1%E7%A5%96%E5%85%88-LeetCode-236-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.2.</span> <span class="toc-text">第 50 题 · 二叉树的最近公共祖先　LeetCode 236　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-7"><span class="toc-number">3.2.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%90%8E%E5%BA%8F%E9%80%92%E5%BD%92"><span class="toc-number">3.2.2.</span> <span class="toc-text">解析 · 后序递归</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-7"><span class="toc-number">3.2.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-52-%E9%A2%98-%C2%B7-%E5%B2%9B%E5%B1%BF%E6%95%B0%E9%87%8F-LeetCode-200-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.3.</span> <span class="toc-text">第 52 题 · 岛屿数量　LeetCode 200　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-8"><span class="toc-number">3.3.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-DFS-%E6%B4%AA%E6%B3%9B%EF%BC%88%E6%B7%B9%E6%B2%A1%E6%B3%95%EF%BC%89"><span class="toc-number">3.3.2.</span> <span class="toc-text">解析 · DFS 洪泛（淹没法）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-8"><span class="toc-number">3.3.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-53-%E9%A2%98-%C2%B7-%E8%85%90%E7%83%82%E7%9A%84%E6%A9%98%E5%AD%90-LeetCode-994-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.4.</span> <span class="toc-text">第 53 题 · 腐烂的橘子　LeetCode 994　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-9"><span class="toc-number">3.4.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%A4%9A%E6%BA%90-BFS%EF%BC%88%E5%B1%82%E5%BA%8F%E6%89%A9%E6%95%A3%EF%BC%89"><span class="toc-number">3.4.2.</span> <span class="toc-text">解析 · 多源 BFS（层序扩散）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-9"><span class="toc-number">3.4.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-54-%E9%A2%98-%C2%B7-%E8%AF%BE%E7%A8%8B%E8%A1%A8-LeetCode-207-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.5.</span> <span class="toc-text">第 54 题 · 课程表　LeetCode 207　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-10"><span class="toc-number">3.5.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F%EF%BC%88Kahn-%E7%AE%97%E6%B3%95%EF%BC%89"><span class="toc-number">3.5.2.</span> <span class="toc-text">解析 · 拓扑排序（Kahn 算法）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-10"><span class="toc-number">3.5.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-55-%E9%A2%98-%C2%B7-%E5%AE%9E%E7%8E%B0-Trie%EF%BC%88%E5%89%8D%E7%BC%80%E6%A0%91%EF%BC%89-LeetCode-208-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.6.</span> <span class="toc-text">第 55 题 · 实现 Trie（前缀树）　LeetCode 208　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-11"><span class="toc-number">3.6.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%AF%8F%E4%B8%AA%E8%8A%82%E7%82%B9%E6%8C%82-children-%E5%AD%97%E5%85%B8-is-end-%E6%A0%87%E8%AE%B0"><span class="toc-number">3.6.2.</span> <span class="toc-text">解析 · 每个节点挂 children 字典 + is_end 标记</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-11"><span class="toc-number">3.6.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-56-%E9%A2%98-%C2%B7-%E5%85%A8%E6%8E%92%E5%88%97-LeetCode-46-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.7.</span> <span class="toc-text">第 56 题 · 全排列　LeetCode 46　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-12"><span class="toc-number">3.7.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%9B%9E%E6%BA%AF-used-%E6%A0%87%E8%AE%B0"><span class="toc-number">3.7.2.</span> <span class="toc-text">解析 · 回溯 + used 标记</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-12"><span class="toc-number">3.7.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-57-%E9%A2%98-%C2%B7-%E5%AD%90%E9%9B%86-LeetCode-78-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.8.</span> <span class="toc-text">第 57 题 · 子集　LeetCode 78　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-13"><span class="toc-number">3.8.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%9B%9E%E6%BA%AF%EF%BC%8C%E6%AF%8F%E4%B8%AA%E5%85%83%E7%B4%A0%E3%80%8C%E9%80%89-%E4%B8%8D%E9%80%89%E3%80%8D"><span class="toc-number">3.8.2.</span> <span class="toc-text">解析 · 回溯，每个元素「选 &#x2F; 不选」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-13"><span class="toc-number">3.8.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-58-%E9%A2%98-%C2%B7-%E7%94%B5%E8%AF%9D%E5%8F%B7%E7%A0%81%E7%9A%84%E5%AD%97%E6%AF%8D%E7%BB%84%E5%90%88-LeetCode-17-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.9.</span> <span class="toc-text">第 58 题 · 电话号码的字母组合　LeetCode 17　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-14"><span class="toc-number">3.9.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%9B%9E%E6%BA%AF%EF%BC%8C%E9%80%90%E4%BD%8D%E9%80%89%E5%AD%97%E6%AF%8D"><span class="toc-number">3.9.2.</span> <span class="toc-text">解析 · 回溯，逐位选字母</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-14"><span class="toc-number">3.9.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-59-%E9%A2%98-%C2%B7-%E7%BB%84%E5%90%88%E6%80%BB%E5%92%8C-LeetCode-39-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.10.</span> <span class="toc-text">第 59 题 · 组合总和　LeetCode 39　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-15"><span class="toc-number">3.10.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%9B%9E%E6%BA%AF%EF%BC%8C%E5%8F%AF%E9%87%8D%E5%A4%8D%E4%BD%BF%E7%94%A8-start-%E5%8E%BB%E9%87%8D"><span class="toc-number">3.10.2.</span> <span class="toc-text">解析 · 回溯，可重复使用 + start 去重</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-15"><span class="toc-number">3.10.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-60-%E9%A2%98-%C2%B7-%E6%8B%AC%E5%8F%B7%E7%94%9F%E6%88%90-LeetCode-22-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.11.</span> <span class="toc-text">第 60 题 · 括号生成　LeetCode 22　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-16"><span class="toc-number">3.11.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%9B%9E%E6%BA%AF%EF%BC%8C%E7%94%A8-open-close-%E8%AE%A1%E6%95%B0%E7%BA%A6%E6%9D%9F"><span class="toc-number">3.11.2.</span> <span class="toc-text">解析 · 回溯，用 open&#x2F;close 计数约束</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-16"><span class="toc-number">3.11.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-61-%E9%A2%98-%C2%B7-%E5%8D%95%E8%AF%8D%E6%90%9C%E7%B4%A2-LeetCode-79-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.12.</span> <span class="toc-text">第 61 题 · 单词搜索　LeetCode 79　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-17"><span class="toc-number">3.12.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E7%BD%91%E6%A0%BC-DFS-%E5%9B%9E%E6%BA%AF%EF%BC%88visited-%E9%98%B2%E5%9B%9E%E5%A4%B4%EF%BC%89"><span class="toc-number">3.12.2.</span> <span class="toc-text">解析 · 网格 DFS + 回溯（visited 防回头）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-17"><span class="toc-number">3.12.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-62-%E9%A2%98-%C2%B7-%E5%88%86%E5%89%B2%E5%9B%9E%E6%96%87%E4%B8%B2-LeetCode-131-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">3.13.</span> <span class="toc-text">第 62 题 · 分割回文串　LeetCode 131　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-18"><span class="toc-number">3.13.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%9B%9E%E6%BA%AF%EF%BC%8C%E4%BB%8E%E8%B5%B7%E7%82%B9%E5%88%87%E5%89%8D%E7%BC%80"><span class="toc-number">3.13.2.</span> <span class="toc-text">解析 · 回溯，从起点切前缀</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-18"><span class="toc-number">3.13.3.</span> <span class="toc-text">代码</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">4.</span> <span class="toc-text">Day07 · 二分 &#x2F; 栈 &#x2F; 堆 &#x2F; 贪心 &#x2F; DP</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-65-%E9%A2%98-%C2%B7-%E6%90%9C%E7%B4%A2%E4%BA%8C%E7%BB%B4%E7%9F%A9%E9%98%B5-LeetCode-74-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.1.</span> <span class="toc-text">第 65 题 · 搜索二维矩阵　LeetCode 74　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-19"><span class="toc-number">4.1.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%8B%89%E5%B9%B3%E6%88%90%E4%B8%80%E7%BB%B4-%E4%BA%8C%E5%88%86"><span class="toc-number">4.1.2.</span> <span class="toc-text">解析 · 拉平成一维 + 二分</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-19"><span class="toc-number">4.1.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-66-%E9%A2%98-%C2%B7-%E6%9F%A5%E6%89%BE%E5%8C%BA%E9%97%B4-LeetCode-34-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.2.</span> <span class="toc-text">第 66 题 · 查找区间　LeetCode 34　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-20"><span class="toc-number">4.2.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%B8%A4%E6%AC%A1%E4%BA%8C%E5%88%86%EF%BC%88lower-bound-upper-bound%EF%BC%89"><span class="toc-number">4.2.2.</span> <span class="toc-text">解析 · 两次二分（lower_bound &#x2F; upper_bound）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-20"><span class="toc-number">4.2.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-67-%E9%A2%98-%C2%B7-%E6%90%9C%E7%B4%A2%E6%97%8B%E8%BD%AC%E6%8E%92%E5%BA%8F%E6%95%B0%E7%BB%84-LeetCode-33-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.3.</span> <span class="toc-text">第 67 题 · 搜索旋转排序数组　LeetCode 33　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-21"><span class="toc-number">4.3.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%BA%8C%E5%88%86%EF%BC%8C%E5%85%88%E5%88%A4%E3%80%8C%E5%93%AA%E5%8D%8A%E6%AE%B5%E6%9C%89%E5%BA%8F%E3%80%8D"><span class="toc-number">4.3.2.</span> <span class="toc-text">解析 · 二分，先判「哪半段有序」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-21"><span class="toc-number">4.3.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-68-%E9%A2%98-%C2%B7-%E6%97%8B%E8%BD%AC%E6%8E%92%E5%BA%8F%E6%95%B0%E7%BB%84%E6%9C%80%E5%B0%8F%E5%80%BC-LeetCode-153-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.4.</span> <span class="toc-text">第 68 题 · 旋转排序数组最小值　LeetCode 153　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-22"><span class="toc-number">4.4.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%BA%8C%E5%88%86%EF%BC%8C%E6%AF%94%E8%BE%83-mid-%E4%B8%8E%E5%8F%B3%E7%AB%AF"><span class="toc-number">4.4.2.</span> <span class="toc-text">解析 · 二分，比较 mid 与右端</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-22"><span class="toc-number">4.4.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-71-%E9%A2%98-%C2%B7-%E6%9C%80%E5%B0%8F%E6%A0%88-LeetCode-155-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.5.</span> <span class="toc-text">第 71 题 · 最小栈　LeetCode 155　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-23"><span class="toc-number">4.5.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%A0%88%E9%87%8C%E5%AD%98%E3%80%8C-%E5%80%BC-%E5%BD%93%E5%89%8D%E6%9C%80%E5%B0%8F%E5%80%BC-%E3%80%8D%E5%85%83%E7%BB%84%EF%BC%88%E6%B3%95%E4%B8%80%EF%BC%89"><span class="toc-number">4.5.2.</span> <span class="toc-text">解析 · 栈里存「(值, 当前最小值)」元组（法一）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-23"><span class="toc-number">4.5.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-72-%E9%A2%98-%C2%B7-%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%A7%A3%E7%A0%81-LeetCode-394-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.6.</span> <span class="toc-text">第 72 题 · 字符串解码　LeetCode 394　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-24"><span class="toc-number">4.6.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%A0%88%EF%BC%88%E9%81%87-%E5%AD%98%E6%A1%A3%EF%BC%8C%E9%81%87-%E7%BB%93%E7%AE%97%EF%BC%89"><span class="toc-number">4.6.2.</span> <span class="toc-text">解析 · 栈（遇 [ 存档，遇 ] 结算）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-24"><span class="toc-number">4.6.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-73-%E9%A2%98-%C2%B7-%E6%AF%8F%E6%97%A5%E6%B8%A9%E5%BA%A6-LeetCode-739-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.7.</span> <span class="toc-text">第 73 题 · 每日温度　LeetCode 739　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-25"><span class="toc-number">4.7.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%8D%95%E8%B0%83%E9%80%92%E5%87%8F%E6%A0%88%EF%BC%88%E5%AD%98%E3%80%8C%E6%B8%A9%E5%BA%A6-%E4%B8%8B%E6%A0%87%E3%80%8D%EF%BC%89"><span class="toc-number">4.7.2.</span> <span class="toc-text">解析 · 单调递减栈（存「温度, 下标」）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-25"><span class="toc-number">4.7.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-75-%E9%A2%98-%C2%B7-%E6%95%B0%E7%BB%84%E4%B8%AD%E7%9A%84%E7%AC%AC-K-%E4%B8%AA%E6%9C%80%E5%A4%A7%E5%85%83%E7%B4%A0-LeetCode-215-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.8.</span> <span class="toc-text">第 75 题 · 数组中的第 K 个最大元素　LeetCode 215　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-26"><span class="toc-number">4.8.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E9%80%9A%E7%94%A8%E8%A7%A3%E6%B3%95-%E2%80%94%E2%80%94-%E6%8E%92%E5%BA%8F%E5%8F%96%E5%80%92%E6%95%B0%E7%AC%AC-k"><span class="toc-number">4.8.2.</span> <span class="toc-text">解析 · 通用解法 —— 排序取倒数第 k</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-26"><span class="toc-number">4.8.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-76-%E9%A2%98-%C2%B7-%E5%89%8D-K-%E4%B8%AA%E9%AB%98%E9%A2%91%E5%85%83%E7%B4%A0-LeetCode-347-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.9.</span> <span class="toc-text">第 76 题 · 前 K 个高频元素　LeetCode 347　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-27"><span class="toc-number">4.9.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E8%AE%A1%E6%95%B0%E5%90%8E%E6%8E%92%E5%BA%8F"><span class="toc-number">4.9.2.</span> <span class="toc-text">解析 · 计数后排序</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-27"><span class="toc-number">4.9.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-79-%E9%A2%98-%C2%B7-%E8%B7%B3%E8%B7%83%E6%B8%B8%E6%88%8F-LeetCode-55-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.10.</span> <span class="toc-text">第 79 题 · 跳跃游戏　LeetCode 55　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-28"><span class="toc-number">4.10.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E8%B4%AA%E5%BF%83%EF%BC%8C%E7%BB%B4%E6%8A%A4%E3%80%8C%E6%9C%80%E8%BF%9C%E5%8F%AF%E8%BE%BE%E3%80%8D"><span class="toc-number">4.10.2.</span> <span class="toc-text">解析 · 贪心，维护「最远可达」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-28"><span class="toc-number">4.10.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-80-%E9%A2%98-%C2%B7-%E8%B7%B3%E8%B7%83%E6%B8%B8%E6%88%8F-II-LeetCode-45-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.11.</span> <span class="toc-text">第 80 题 · 跳跃游戏 II　LeetCode 45　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-29"><span class="toc-number">4.11.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E8%B4%AA%E5%BF%83%EF%BC%8C%E6%8C%89%E3%80%8C%E8%B7%B3%E8%B7%83%E5%8C%BA%E9%97%B4%E3%80%8D%E8%AE%A1%E6%AD%A5"><span class="toc-number">4.11.2.</span> <span class="toc-text">解析 · 贪心，按「跳跃区间」计步</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-29"><span class="toc-number">4.11.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-81-%E9%A2%98-%C2%B7-%E5%88%92%E5%88%86%E5%AD%97%E6%AF%8D%E5%8C%BA%E9%97%B4-LeetCode-763-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.12.</span> <span class="toc-text">第 81 题 · 划分字母区间　LeetCode 763　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-30"><span class="toc-number">4.12.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%85%88%E8%AE%B0%E6%AF%8F%E4%B8%AA%E5%AD%97%E6%AF%8D%E3%80%8C%E6%9C%80%E5%90%8E%E5%87%BA%E7%8E%B0%E4%BD%8D%E7%BD%AE%E3%80%8D%EF%BC%8C%E5%86%8D%E8%B4%AA%E5%BF%83%E5%88%87%E6%AE%B5"><span class="toc-number">4.12.2.</span> <span class="toc-text">解析 · 先记每个字母「最后出现位置」，再贪心切段</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-30"><span class="toc-number">4.12.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-84-%E9%A2%98-%C2%B7-%E6%89%93%E5%AE%B6%E5%8A%AB%E8%88%8D-LeetCode-198-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">4.13.</span> <span class="toc-text">第 84 题 · 打家劫舍　LeetCode 198　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-31"><span class="toc-number">4.13.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-DP%EF%BC%88%E9%80%89-%E4%B8%8D%E9%80%89%EF%BC%89"><span class="toc-number">4.13.2.</span> <span class="toc-text">解析 · DP（选&#x2F;不选）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-31"><span class="toc-number">4.13.3.</span> <span class="toc-text">代码</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">5.</span> <span class="toc-text">Day08 · 动态规划 &#x2F; 双指针</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-85-%E9%A2%98-%C2%B7-%E5%AE%8C%E5%85%A8%E5%B9%B3%E6%96%B9%E6%95%B0-LeetCode-279-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.1.</span> <span class="toc-text">第 85 题 · 完全平方数　LeetCode 279　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-32"><span class="toc-number">5.1.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85-DP"><span class="toc-number">5.1.2.</span> <span class="toc-text">解析 · 完全背包 DP</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-32"><span class="toc-number">5.1.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-86-%E9%A2%98-%C2%B7-%E9%9B%B6%E9%92%B1%E5%85%91%E6%8D%A2-LeetCode-322-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.2.</span> <span class="toc-text">第 86 题 · 零钱兑换　LeetCode 322　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-33"><span class="toc-number">5.2.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85-DP%EF%BC%88%E6%9C%80%E5%B0%8F%E4%B8%AA%E6%95%B0%EF%BC%89"><span class="toc-number">5.2.2.</span> <span class="toc-text">解析 · 完全背包 DP（最小个数）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-33"><span class="toc-number">5.2.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-87-%E9%A2%98-%C2%B7-%E5%8D%95%E8%AF%8D%E6%8B%86%E5%88%86-LeetCode-139-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.3.</span> <span class="toc-text">第 87 题 · 单词拆分　LeetCode 139　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-34"><span class="toc-number">5.3.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-DP%EF%BC%88%E5%B8%83%E5%B0%94%EF%BC%89"><span class="toc-number">5.3.2.</span> <span class="toc-text">解析 · DP（布尔）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-34"><span class="toc-number">5.3.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-88-%E9%A2%98-%C2%B7-%E6%9C%80%E9%95%BF%E9%80%92%E5%A2%9E%E5%AD%90%E5%BA%8F%E5%88%97-LeetCode-300-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.4.</span> <span class="toc-text">第 88 题 · 最长递增子序列　LeetCode 300　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-35"><span class="toc-number">5.4.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-DP%EF%BC%88O-n%C2%B2-%E7%89%88%EF%BC%89"><span class="toc-number">5.4.2.</span> <span class="toc-text">解析 · DP（O(n²) 版）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-35"><span class="toc-number">5.4.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-89-%E9%A2%98-%C2%B7-%E4%B9%98%E7%A7%AF%E6%9C%80%E5%A4%A7%E5%AD%90%E6%95%B0%E7%BB%84-LeetCode-152-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.5.</span> <span class="toc-text">第 89 题 · 乘积最大子数组　LeetCode 152　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-36"><span class="toc-number">5.5.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E5%90%8C%E6%97%B6%E7%BB%B4%E6%8A%A4%E3%80%8C%E6%9C%80%E5%A4%A7%E7%A7%AF%E3%80%8D%E5%92%8C%E3%80%8C%E6%9C%80%E5%B0%8F%E7%A7%AF%E3%80%8D"><span class="toc-number">5.5.2.</span> <span class="toc-text">解析 · 同时维护「最大积」和「最小积」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-36"><span class="toc-number">5.5.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-90-%E9%A2%98-%C2%B7-%E5%88%86%E5%89%B2%E7%AD%89%E5%92%8C%E5%AD%90%E9%9B%86-LeetCode-416-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.6.</span> <span class="toc-text">第 90 题 · 分割等和子集　LeetCode 416　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-37"><span class="toc-number">5.6.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-0-1-%E8%83%8C%E5%8C%85%EF%BC%88%E5%B8%83%E5%B0%94%EF%BC%89"><span class="toc-number">5.6.2.</span> <span class="toc-text">解析 · 0&#x2F;1 背包（布尔）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-37"><span class="toc-number">5.6.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-91-%E9%A2%98-%C2%B7-%E4%B8%8D%E5%90%8C%E8%B7%AF%E5%BE%84-LeetCode-62-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.7.</span> <span class="toc-text">第 91 题 · 不同路径　LeetCode 62　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-38"><span class="toc-number">5.7.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%BA%8C%E7%BB%B4-DP%EF%BC%88%E8%B7%AF%E5%BE%84%E6%95%B0-%E5%B7%A6%E8%BE%B9%E6%9D%A5%E7%9A%84-%E4%B8%8A%E8%BE%B9%E6%9D%A5%E7%9A%84%EF%BC%89"><span class="toc-number">5.7.2.</span> <span class="toc-text">解析 · 二维 DP（路径数 &#x3D; 左边来的 + 上边来的）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-38"><span class="toc-number">5.7.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-92-%E9%A2%98-%C2%B7-%E6%9C%80%E5%B0%8F%E8%B7%AF%E5%BE%84%E5%92%8C-LeetCode-64-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.8.</span> <span class="toc-text">第 92 题 · 最小路径和　LeetCode 64　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-39"><span class="toc-number">5.8.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%BA%8C%E7%BB%B4-DP%EF%BC%88%E6%9C%80%E5%B0%8F%E4%BB%A3%E4%BB%B7-%E5%BD%93%E5%89%8D%E6%A0%BC-min-%E4%B8%8A%E6%96%B9-%E5%B7%A6%E6%96%B9-%EF%BC%89"><span class="toc-number">5.8.2.</span> <span class="toc-text">解析 · 二维 DP（最小代价 &#x3D; 当前格 + min(上方, 左方)）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-39"><span class="toc-number">5.8.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-93-%E9%A2%98-%C2%B7-%E6%9C%80%E9%95%BF%E5%9B%9E%E6%96%87%E5%AD%90%E4%B8%B2-LeetCode-5-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.9.</span> <span class="toc-text">第 93 题 · 最长回文子串　LeetCode 5　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-40"><span class="toc-number">5.9.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%B8%AD%E5%BF%83%E6%89%A9%E5%B1%95%E6%B3%95%EF%BC%88%E6%9E%9A%E4%B8%BE%E6%AF%8F%E4%B8%AA%E5%9B%9E%E6%96%87%E4%B8%AD%E5%BF%83%EF%BC%8C%E5%90%91%E4%B8%A4%E8%BE%B9%E6%89%A9%EF%BC%89"><span class="toc-number">5.9.2.</span> <span class="toc-text">解析 · 中心扩展法（枚举每个回文中心，向两边扩）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-40"><span class="toc-number">5.9.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-94-%E9%A2%98-%C2%B7-%E6%9C%80%E9%95%BF%E5%85%AC%E5%85%B1%E5%AD%90%E5%BA%8F%E5%88%97-LeetCode-1143-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.10.</span> <span class="toc-text">第 94 题 · 最长公共子序列　LeetCode 1143　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-41"><span class="toc-number">5.10.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%BA%8C%E7%BB%B4-DP%EF%BC%88%E7%BB%8F%E5%85%B8-LCS%EF%BC%89"><span class="toc-number">5.10.2.</span> <span class="toc-text">解析 · 二维 DP（经典 LCS）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-41"><span class="toc-number">5.10.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-98-%E9%A2%98-%C2%B7-%E9%A2%9C%E8%89%B2%E5%88%86%E7%B1%BB-LeetCode-75-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.11.</span> <span class="toc-text">第 98 题 · 颜色分类　LeetCode 75　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-42"><span class="toc-number">5.11.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%B8%89%E6%8C%87%E9%92%88%EF%BC%88%E8%8D%B7%E5%85%B0%E5%9B%BD%E6%97%97%EF%BC%89"><span class="toc-number">5.11.2.</span> <span class="toc-text">解析 · 三指针（荷兰国旗）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-42"><span class="toc-number">5.11.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-99-%E9%A2%98-%C2%B7-%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%8E%92%E5%88%97-LeetCode-31-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.12.</span> <span class="toc-text">第 99 题 · 下一个排列　LeetCode 31　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-43"><span class="toc-number">5.12.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E4%BB%8E%E5%8F%B3%E5%BE%80%E5%B7%A6%E6%89%BE%E3%80%8C%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%AF%E5%8F%98%E5%A4%A7%E3%80%8D%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%8C%E5%86%8D%E4%BA%A4%E6%8D%A2%E3%80%81%E5%8F%8D%E8%BD%AC"><span class="toc-number">5.12.2.</span> <span class="toc-text">解析 · 从右往左找「第一个可变大」的位置，再交换、反转</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-43"><span class="toc-number">5.12.3.</span> <span class="toc-text">代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC-100-%E9%A2%98-%C2%B7-%E5%AF%BB%E6%89%BE%E9%87%8D%E5%A4%8D%E6%95%B0-LeetCode-287-%F0%9F%9F%A1-%E4%B8%AD%E7%AD%89"><span class="toc-number">5.13.</span> <span class="toc-text">第 100 题 · 寻找重复数　LeetCode 287　🟡 中等</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%98%E7%9B%AE-44"><span class="toc-number">5.13.1.</span> <span class="toc-text">题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E6%9E%90-%C2%B7-%E6%8A%8A%E3%80%8C%E5%80%BC%E3%80%8D%E5%BD%93%E3%80%8C%E4%B8%8B%E4%B8%80%E4%B8%AA%E4%B8%8B%E6%A0%87%E3%80%8D%EF%BC%8C%E7%94%A8-Floyd-%E5%BF%AB%E6%85%A2%E6%8C%87%E9%92%88%E6%89%BE%E7%8E%AF%E5%85%A5%E5%8F%A3"><span class="toc-number">5.13.2.</span> <span class="toc-text">解析 · 把「值」当「下一个下标」，用 Floyd 快慢指针找环入口</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81-44"><span class="toc-number">5.13.3.</span> <span class="toc-text">代码</span></a></li></ol></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/10/10/hot100-xia-pian-44-ti/" title="LeetCode 热题 HOT 100 · 下篇（共 44 题）">LeetCode 热题 HOT 100 · 下篇（共 44 题）</a><time datetime="2026-10-10T00:00:00.000Z" title="发表于 2026-10-10 08:00:00">2026-10-10</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/10/10/hot100-shang-pian-44-ti/" title="LeetCode 热题 HOT 100 · 上篇（共 44 题）">LeetCode 热题 HOT 100 · 上篇（共 44 题）</a><time datetime="2026-10-10T00:00:00.000Z" title="发表于 2026-10-10 08:00:00">2026-10-10</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/08/24/jian-bu-xun-lian/" title="肩部训练"><img src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/DZKJ/cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="肩部训练"/></a><div class="content"><a class="title" href="/2026/08/24/jian-bu-xun-lian/" title="肩部训练">肩部训练</a><time datetime="2026-08-24T00:00:00.000Z" title="发表于 2026-08-24 08:00:00">2026-08-24</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/08/24/xiong-bu-xun-lian/" title="胸部训练"><img src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/DZKX/cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="胸部训练"/></a><div class="content"><a class="title" href="/2026/08/24/xiong-bu-xun-lian/" title="胸部训练">胸部训练</a><time datetime="2026-08-24T00:00:00.000Z" title="发表于 2026-08-24 08:00:00">2026-08-24</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/08/24/bei-bu-xun-lian/" title="背部训练"><img src="https://zyydgrbk.oss-cn-chengdu.aliyuncs.com/images/DZKB/cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="背部训练"/></a><div class="content"><a class="title" href="/2026/08/24/bei-bu-xun-lian/" title="背部训练">背部训练</a><time datetime="2026-08-24T00:00:00.000Z" title="发表于 2026-08-24 08:00:00">2026-08-24</time></div></div></div></div></div></div></main><footer id="footer" style="background: transparent"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 邹阳</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">记录技术、产品、思考与生活。</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="https://npm.elemecdn.com/vue@2.6.11"></script><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script>window.RAG_SEARCH_ENDPOINT="https://rag.zyydgrbk.top/api/agent/chat";</script><script src="/js/rag-client.js" defer></script><script src="https://cdn.jsdelivr.net/npm/pjax/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>
